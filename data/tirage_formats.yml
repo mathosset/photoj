@@ -1,0 +1,17 @@
+- id: A4
+  label: "A4"
+  dimensions: "21 × 29,7 cm"
+  papier: "Papier baryté Canson Infinity Baryta Prestige II 340 g, coton et alpha-cellulose, sans acide"
+  prix: 90
+
+- id: A3
+  label: "A3"
+  dimensions: "29,7 × 42 cm"
+  papier: "Papier photo satiné Canson Infinity PhotoSatin Premium RC 270 g"
+  prix: 140
+
+- id: A3plus
+  label: "A3+"
+  dimensions: "32,9 × 48,3 cm"
+  papier: "Papier photo semi-brillant Epson Premium Semi-Gloss"
+  prix: 180

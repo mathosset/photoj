@@ -264,6 +264,9 @@ article h1 { color: rgb(78, 75, 75); font-size: 1.7em; }
 .tirage-title { font-size: 1em; font-weight: 700; color: #111; margin: 8px 0 4px; text-transform: uppercase; }
 .tirage-paper { font-size: 1.1em; color: #555; margin: 1px; }
 .tirage-price { font-size: 1.4em; font-weight: 700; color: #424242; }
+.tirage-status { font-size: 1em; color: #555; margin: 1px; }
+.tirage-status-epuise { color: #a33; font-weight: 700; text-transform: uppercase; }
+.tirage-card.tirage-epuise .tirage-frame { opacity: 0.6; }
 
 /* === Page détail tirage === */
 .tirage-page { margin-top: 20px; }
@@ -365,6 +368,25 @@ article h1 { color: rgb(78, 75, 75); font-size: 1.7em; }
 .tirages-infos p {
   font-size: 1.2em;
   margin-bottom: 15px;
+}
+
+.tirages-infos h3 {
+  font-size: 1.25em;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.tirages-infos ul {
+  font-size: 1.2em;
+  margin-bottom: 15px;
+  padding-left: 20px;
+}
+
+.tirages-infos ul li {
+  margin-bottom: 8px;
 }
 
 /* === FAQ Tirages === */

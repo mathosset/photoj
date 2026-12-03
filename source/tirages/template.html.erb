@@ -1,4 +1,6 @@
 <%# source/tirages/template.html.erb %>
+<% _restants = 30 - tirage.exemplaires_vendus.to_i %>
+<% _epuise = _restants <= 0 %>
 <% content_for :head do %>
 <script type="application/ld+json">
 <%= ({
@@ -11,9 +13,9 @@
   "offers" => {
     "@type" => "AggregateOffer",
     "priceCurrency" => "EUR",
-    "lowPrice" => (tirage.prices || []).map { |p| p.price.to_i }.min || 50,
-    "highPrice" => (tirage.prices || []).map { |p| p.price.to_i }.max || 180,
-    "availability" => "https://schema.org/InStock",
+    "lowPrice" => data.tirage_formats.map { |f| f.prix.to_i }.min,
+    "highPrice" => data.tirage_formats.map { |f| f.prix.to_i }.max,
+    "availability" => _epuise ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
     "seller" => { "@type" => "Person", "name" => "Mathieu Thomasset", "url" => "https://www.mathieuthomasset.fr" }
   }
 }).to_json %>
@@ -73,39 +75,50 @@
       <h1 id="upper"><%= tirage.title %> — <%= tirage.year %></h1>
       <p class="tirage-ref">Réf. : <%= tirage.id.upcase %></p>
 
-      <!-- prix par défaut -->
-      <p id="selected-price" class="tirage-price"><%= tirage.default_price %></p>
+      <% if _epuise %>
+        <p class="tirage-status tirage-status-epuise">Édition épuisée</p>
+      <% else %>
+        <p class="tirage-status">Édition limitée · <%= _restants %> / 30 disponibles</p>
+        <!-- prix par défaut : format le moins cher -->
+        <p id="selected-price" class="tirage-price"><%= data.tirage_formats.first.prix %> €</p>
+      <% end %>
 
       <p class="tirage-description"><%= tirage.description %></p>
 
-      <% if tirage.paper_default %>
-        <p class="tirage-paper"><i class="fa fa-check"></i> <%= tirage.paper_default %></p>
-      <% end %>
+      <p class="tirage-paper"><i class="fa fa-check"></i> Signé et numéroté au crayon, timbre sec, certificat d'authenticité.</p>
 
-      <% if (tirage.prices || []).any? %>
-        <h4>Choisir la version :</h4>
+      <p class="tirage-process">
+        Tous les tirages sont imprimés par moi-même, à la commande, sur une imprimante Epson EcoTank ET-8550 avec des encres Epson Claria ET Premium.
+      </p>
+
+      <% unless _epuise %>
+        <h4>Choisir le format :</h4>
         <form id="price-options">
-          <% tirage.prices.each_with_index do |p, idx| %>
+          <% data.tirage_formats.each_with_index do |f, idx| %>
             <div class="price-option">
               <label>
                 <input type="radio"
                        name="tirage_price"
-                       value="<%= p[:price] %>"
-                       data-label="<%= p[:label] %>"
-                       <%= 'checked' if p[:is_default] %>>
-                <span><%= p[:label] %> — <%= p[:price] %></span>
+                       value="<%= f.prix %> €"
+                       data-label="<%= f.label %> (<%= f.dimensions %>)"
+                       <%= 'checked' if idx == 0 %>>
+                <span><%= f.label %> (<%= f.dimensions %>) — <%= f.papier %> — <%= f.prix %> €</span>
               </label>
             </div>
           <% end %>
         </form>
       <% end %>
 
+      <p><a href="/tirages#editions-garanties">Voir le détail des éditions et garanties</a></p>
+
       <div class="spacer"></div>
+      <% unless _epuise %>
       <p>
         <a href="/demande-de-contact?tirage=<%= tirage.title %>" class="btn-modern" id="commander-btn">
           <i class="fa fa-cubes"></i> Commander ce tirage
         </a>
       </p>
+      <% end %>
     </div>
   </div>
   <p><%= partial 'layouts/tiragesinfos' %></p>

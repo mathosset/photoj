@@ -1,6 +1,6 @@
 ---
 title: "Mathieu Thomasset – Tirages photographiques d’art en Vendée"
-description: "Galerie de tirages d’art photographiques en éditions limitées, signées et numérotées. Tirages disponibles à la vente en Vendée et expédition France entière."
+description: "Tirages photographiques originaux de Mathieu Thomasset, en éditions limitées à 30 exemplaires signés et numérotés, avec certificat d'authenticité. Livraison en France et en Europe."
 preferred_url: "https://www.mathieuthomasset.fr/tirages"
 ---
 
@@ -30,19 +30,27 @@ preferred_url: "https://www.mathieuthomasset.fr/tirages"
     <div class="row">
       <div class="col-xs-12 col-sm-10 col-md-offset-1">
         <h1 id="upper">Tirages photographiques d'art</h1>
-        <p>
-          Découvrez ma galerie virtuelle de <strong>tirages photographiques</strong> disponibles en <strong>Open Edition</strong> ou en <strong>Editions Limitées</strong> numérotées et signées. Cliquez sur une image pour découvrir ses détails, ses mises en scène et les formats disponibles.
-        </p>
       </div>
     </div>
   </div>
 </section>
 
 <div class="container-fluid">
+  <div class="row">
+    <div class="col-xs-12 col-sm-10 col-md-offset-1">
+      <h2>Tirages originaux — éditions limitées</h2>
+      <p class="intro">
+        Chaque image est éditée en 30 exemplaires au total, tous formats confondus. Chaque tirage est imprimé par moi-même, signé et numéroté de ma main, marqué d'un timbre sec et accompagné d'un certificat d'authenticité.
+      </p>
+    </div>
+  </div>
+  <% _prix_min = data.tirage_formats.map { |f| f.prix.to_i }.min %>
   <section class="masonry-grid tirages-grid">
   <div class="grid-sizer"></div>
   <% data.tirages.each do |t| %>
-    <div class="grid-item tirage-card">
+    <% _restants = 30 - t.exemplaires_vendus.to_i %>
+    <% _epuise = _restants <= 0 %>
+    <div class="grid-item tirage-card<%= ' tirage-epuise' if _epuise %>">
       <a href="/tirages/<%= t.id %>" class="tirage-link">
         <div class="tirage-square">
           <div class="tirage-frame">
@@ -52,18 +60,17 @@ preferred_url: "https://www.mathieuthomasset.fr/tirages"
       </a>
       <div class="tirage-info">
         <h3 class="tirage-title"><%= t.title %></h3>
-        <% if t.default_paper %>
-          <p class="tirage-paper">✔ <%= t.default_paper %></p>
+        <% if _epuise %>
+          <p class="tirage-status tirage-status-epuise">Édition épuisée</p>
+        <% else %>
+          <p class="tirage-status">Édition limitée · <%= _restants %> / 30 disponibles</p>
+          <p class="tirage-price">à partir de <%= _prix_min %> €</p>
         <% end %>
-        <% if t.default_price %>
-            <p class="tirage-price"><%= t.default_price %></p>
-          <% elsif (t.prices || []).any? %>
-            <p class="tirage-price"><%= t.prices.first[:price] %></p>
-          <% end %>
       </div>
     </div>
     <% end %>
   </section>
+  <p><%= partial 'layouts/tirageseditionsgaranties' %></p>
   <p><%= partial 'layouts/tiragesinfos' %></p>
   <p><%= partial 'layouts/tiragesfaq' %></p>
 </div>
