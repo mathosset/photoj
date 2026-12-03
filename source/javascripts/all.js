@@ -205,4 +205,14 @@ $(document).ready(function() {
     });
   }
 
+  // === Formulaire de contact : indicateur de chargement ===
+  // FormSubmit peut prendre jusqu'à une minute à répondre, on rassure l'utilisateur pendant l'attente.
+  var $contactForm = $('#contactForm form');
+  if ($contactForm.length) {
+    $contactForm.on('submit', function() {
+      var $btn = $contactForm.find('button[type="submit"]');
+      $btn.prop('disabled', true).html('<i class="fa fa-spinner fa-spin"></i> Envoi en cours...');
+    });
+  }
+
 });
