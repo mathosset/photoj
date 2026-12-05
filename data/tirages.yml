@@ -6,7 +6,7 @@
   mockups:
   description: >
      Tirage original en édition limitée à 30 exemplaires, tous formats confondus, signé et numéroté à la main.
-  exemplaires_vendus: 0
+  exemplaires_vendus: 1
 
 - id: Kyoto2
   title: "Écho urbain"
@@ -26,7 +26,7 @@
   mockups:
   description: >
      Tirage original en édition limitée à 30 exemplaires, tous formats confondus, signé et numéroté à la main.
-  exemplaires_vendus: 0
+  exemplaires_vendus: 1
 
 - id: Shinjuku
   title: "Shinjuku"
@@ -37,13 +37,13 @@
      Tirage original en édition limitée à 30 exemplaires, tous formats confondus, signé et numéroté à la main.
   exemplaires_vendus: 0
 
-- id: Narita
-  title: "Sur le tarmac"
-  year: 2024
-  original: "tirage5.jpg"
-  mockups:
-    - "tirage5_mockup1.jpg"
-    - "tirage5_mockup2.jpg"
-  description: >
-     Tirage original en édition limitée à 30 exemplaires, tous formats confondus, signé et numéroté à la main.
-  exemplaires_vendus: 0
+# - id: Narita
+#   title: "Sur le tarmac"
+#   year: 2024
+#   original: "tirage5.jpg"
+#   mockups:
+#     - "tirage5_mockup1.jpg"
+#     - "tirage5_mockup2.jpg"
+#   description: >
+#      Tirage original en édition limitée à 30 exemplaires, tous formats confondus, signé et numéroté à la main.
+#   exemplaires_vendus: 0
