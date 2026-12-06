@@ -60,4 +60,4 @@ J'ai réalisé des reportages industriels pour des chantiers navals en Loire-Atl
 
 **Zone d'intervention :** Vendée (85), Loire-Atlantique (44), Pays de la Loire, Grand Ouest.
 
-[Voir mes reportages d'entreprise](/entreprise) — [En savoir plus sur mes missions en Vendée](/photographe-vendee) — [Demander un devis](/demande-de-contact)
+[Photographe industriel en Pays de la Loire](/photographe-industrie-pays-de-la-loire) — [Voir mes reportages d'entreprise](/entreprise) — [En savoir plus sur mes missions en Vendée](/photographe-vendee) — [Demander un devis](/demande-de-contact)
