@@ -4,6 +4,9 @@
   _src  = File.dirname(File.dirname(blog.articles.first.source_file))
   _root = File.dirname(_src)
 
+  _excluded = data.sitemap_exclusions.to_a.map(&:to_s)
+  _keep = ->(loc) { !_excluded.include?(loc.to_s.chomp('/')) }
+
   _mtime = ->(path) { File.mtime(path).strftime('%Y-%m-%d') rescue Date.today.iso8601 }
 %>
 
@@ -22,7 +25,7 @@
     { file: 'entreprise.html.erb',         loc: '/entreprise',         freq: 'monthly', pri: '0.8' },
     { file: 'publications.html.erb',       loc: '/publications',       freq: 'monthly', pri: '0.7' },
     { file: 'demande-de-contact.html.erb', loc: '/demande-de-contact', freq: 'monthly', pri: '0.7' },
-  ].each do |p| %>
+  ].select { |p| _keep.(p[:loc]) }.each do |p| %>
   <url>
     <loc>https://www.mathieuthomasset.fr<%= p[:loc] %></loc>
     <lastmod><%= _mtime.(File.join(_src, p[:file])) %></lastmod>
@@ -39,7 +42,7 @@
     { file: 'photographe-artisan-vendee.html.erb',     loc: '/photographe-artisan-vendee',     freq: 'monthly', pri: '0.7' },
     { file: 'photographe-agriculture-vendee.html.erb', loc: '/photographe-agriculture-vendee', freq: 'monthly', pri: '0.7' },
     { file: 'photographe-industrie-pays-de-la-loire.html.erb', loc: '/photographe-industrie-pays-de-la-loire', freq: 'monthly', pri: '0.7' },
-  ].each do |p| %>
+  ].select { |p| _keep.(p[:loc]) }.each do |p| %>
   <url>
     <loc>https://www.mathieuthomasset.fr<%= p[:loc] %></loc>
     <lastmod><%= _mtime.(File.join(_src, p[:file])) %></lastmod>
@@ -55,7 +58,7 @@
     { file: 'coulissespelerin.html.erb',loc: '/coulissespelerin',freq: 'yearly',  pri: '0.5' },
     { file: 'exposition-voie.html.erb', loc: '/exposition-voie', freq: 'yearly',  pri: '0.5' },
     { file: 'bio.html.erb',             loc: '/bio',             freq: 'yearly',  pri: '0.5' },
-  ].each do |p| %>
+  ].select { |p| _keep.(p[:loc]) }.each do |p| %>
   <url>
     <loc>https://www.mathieuthomasset.fr<%= p[:loc] %></loc>
     <lastmod><%= _mtime.(File.join(_src, p[:file])) %></lastmod>
@@ -66,7 +69,7 @@
 
   <!-- ===================== PAGES DE TIRAGES ===================== -->
   <% _tirages_mtime = _mtime.(File.join(_root, 'data', 'tirages.yml')) %>
-  <% data.tirages.each do |t| %>
+  <% data.tirages.select { |t| _keep.("/tirages/#{t.id}") }.each do |t| %>
   <url>
     <loc>https://www.mathieuthomasset.fr/tirages/<%= t.id %></loc>
     <lastmod><%= _tirages_mtime %></lastmod>
@@ -76,7 +79,7 @@
   <% end %>
 
   <!-- ===================== ARTICLES DE BLOG ===================== -->
-  <% blog.articles.each do |article| %>
+  <% blog.articles.select { |a| _keep.(a.url.sub('.html', '')) }.each do |article| %>
   <url>
     <loc>https://www.mathieuthomasset.fr<%= article.url.sub('.html', '') %></loc>
     <lastmod><%= article.date.to_date.iso8601 %></lastmod>
