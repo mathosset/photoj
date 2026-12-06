@@ -53,4 +53,4 @@ Parmi mes clients nantais : Virage Group, Port de Nantes-Saint-Nazaire, Universi
 - Versions web optimisées pour LinkedIn, site institutionnel et presse
 - Délai de livraison : 48 à 72 h pour les portraits, une semaine pour les reportages
 
-[Voir la page Nantes](/photographe-nantes) — [Portraits corporate](/portraits) — [Demander un devis](/demande-de-contact)
+[Voir la page Nantes](/photographe-nantes) — [Portraits corporate](/portraits) — [Reportages d'entreprise en Vendée](/entreprise) — [Demander un devis](/demande-de-contact)

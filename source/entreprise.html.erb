@@ -108,6 +108,27 @@ preferred_url: "https://www.mathieuthomasset.fr/entreprise"
     </p>
   </div>
 </div>
+
+<!-- Panel 6 : Secteurs et références -->
+<div class="panel panel-default">
+  <div class="panel-heading">
+    <h2 class="panel-title">Secteurs et références</h2>
+  </div>
+  <div class="panel-body">
+    <h3>Secteurs</h3>
+    <ul>
+      <% data.references_entreprise.secteurs.each do |r| %>
+        <li><%= link_to r.titre, r.url %> — <%= r.description %></li>
+      <% end %>
+    </ul>
+    <h3>Références</h3>
+    <ul>
+      <% data.references_entreprise.references.each do |r| %>
+        <li><%= link_to r.titre, r.url %> — <%= r.description %></li>
+      <% end %>
+    </ul>
+  </div>
+</div>
 </section>
 <section class="faqportraits">
   <h2>FAQ – Reportage & portraits d’entreprise en Vendée</h2>

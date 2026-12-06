@@ -50,4 +50,4 @@ Je réalise des **portraits LinkedIn en Vendée** et dans le Grand Ouest, avec u
 
 Livraison des fichiers sous 48 à 72 h, optimisés pour LinkedIn (recadrage carré, résolution web) et pour l'impression.
 
-[Voir mes portraits professionnels](/portraits) — [Demander un devis](/demande-de-contact)
+[Voir mes portraits professionnels](/portraits) — [Reportages d'entreprise en Vendée](/entreprise) — [Demander un devis](/demande-de-contact)

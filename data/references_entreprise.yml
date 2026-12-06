@@ -1,0 +1,32 @@
+secteurs:
+  - url: /photographe-industriel-vendee
+    titre: "Photographe industriel en Vendée"
+    description: "Reportages en usines, sur chantiers, en milieu maritime. Images pour vos supports de communication, dossiers de presse et appels d'offres."
+  - url: /photographe-corporate-nantes
+    titre: "Photographe corporate à Nantes"
+    description: "Portraits de dirigeants, reportages d'équipes, événements d'entreprise. Studio mobile disponible, déplacement en 45 min depuis la Vendée."
+  - url: /photo-savoir-faire-artisanal-vendee
+    titre: "Valoriser son savoir-faire artisanal par la photo"
+    description: "Comment la photo valorise votre métier, renforce votre crédibilité et améliore votre visibilité en ligne."
+  - url: /portrait-linkedin-professionnel-vendee
+    titre: "Portrait LinkedIn professionnel en Vendée"
+    description: "Plus de visibilité, de crédibilité et de prises de contact. Ce que ça change concrètement, et comment se préparer."
+  - url: /preparer-reportage-photo-entreprise-vendee
+    titre: "Préparer un reportage photo en entreprise"
+    description: "Les étapes clés pour optimiser la journée de prise de vue et obtenir des images exploitables immédiatement."
+references:
+  - url: /viragegroup
+    titre: "Groupe Virage, Nantes"
+    description: "Reportage corporate et portraits de salariés pour l'éditeur de logiciels Groupe Virage à Nantes."
+  - url: /ateliers-perrault
+    titre: "Portrait aux Ateliers Perrault"
+    description: "Portrait de Jean-Louis Bidet, menuisier et chef de l'atelier de menuiserie des Ateliers Perrault."
+  - url: /grain-de-sail
+    titre: "Grain de Sail"
+    description: "Le renouveau de la marine marchande à voile."
+  - url: /un-chantier-xxl
+    titre: "Un chantier XXL"
+    description: "Visite du chantier du Marché d'intérêt national MIN de Nantes, le deuxième de France après Rungis."
+  - url: /nouveau-min-de-nantes
+    titre: "Nouveau MiN de Nantes"
+    description: "Installation des opérateurs pour l'ouverture du nouveau Marché d'Intérêt National de Nantes, le 2ème marché de gros de France après Rungis."

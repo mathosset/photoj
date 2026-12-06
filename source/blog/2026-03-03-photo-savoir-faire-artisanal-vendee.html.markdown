@@ -50,4 +50,4 @@ Je livre 40 à 60 images sélectionnées et retouchées sous une semaine, en hau
 
 **Zone d'intervention :** Vendée (85), Loire-Atlantique (44), Maine-et-Loire (49), Pays de la Loire.
 
-[Découvrir mes reportages d'artisans en Vendée](/photographe-artisan-vendee) — [Demander un devis](/demande-de-contact)
+[Découvrir mes reportages d'artisans en Vendée](/photographe-artisan-vendee) — [Reportages d'entreprise en Vendée](/entreprise) — [Demander un devis](/demande-de-contact)
