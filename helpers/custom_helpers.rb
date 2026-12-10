@@ -11,8 +11,19 @@ module CustomHelpers
     current_page.data.image_path || data.site.logo_image_path
   end
 
+  # URL absolue de la page courante, sans .html ni /index.html (l'accueil = ".../").
   def current_page_url
-    "#{data.site.url}#{current_page.url}"
+    "#{data.site.url.to_s.chomp('/')}#{clean_url(current_page.url)}"
+  end
+
+  # URL canonique : preferred_url du frontmatter si présent (normalisée),
+  # sinon URL de la page courante. Sert au canonical, à og:url et au JSON-LD.
+  def canonical_url
+    base = data.site.url.to_s.chomp('/')
+    pref = current_page.data.preferred_url.to_s
+    return current_page_url if pref.empty?
+    url = pref.sub(%r{/index\.html\z}, '/').sub(/\.html\z/, '')
+    url == base ? "#{base}/" : url
   end
 
   # Retire l'extension .html (et /index.html) d'une URL interne.

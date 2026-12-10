@@ -13,7 +13,7 @@
     <% _is_homepage     = current_page.data.preferred_url == 'https://www.mathieuthomasset.fr' %>
     <% _is_blog_article = !current_page.data.date.nil? %>
     <% _og_image = _is_blog_article && current_page.data.thumbnail ? "https://www.mathieuthomasset.fr#{current_page.data.thumbnail}" : "https://www.mathieuthomasset.fr/images/moi.jpg" %>
-    <% _og_url = current_page.data.preferred_url || current_page_url %>
+    <% _og_url = canonical_url %>
 
     <!-- Twitter Card data -->
     <meta name="twitter:card" content="summary_large_image">
@@ -33,9 +33,7 @@
     <meta property="og:description" content="<%= page_description %>"/>
     <meta property="og:site_name" content="<%= data.site.title %>"/>
 
-    <% if current_page.data.preferred_url %>
-      <link rel="canonical" href="<%= current_page.data.preferred_url %>">
-    <% end %>
+    <link rel="canonical" href="<%= canonical_url %>">
 
     <!-- Schema.org JSON-LD — LocalBusiness / ProfessionalService (toutes pages) -->
     <script type="application/ld+json">
@@ -163,9 +161,9 @@
         { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.mathieuthomasset.fr" },
         <% if _is_blog_article %>
         { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mathieuthomasset.fr/blog" },
-        { "@type": "ListItem", "position": 3, "name": <%= current_page.data.title.to_s.to_json %>, "item": <%= current_page_url.to_json %> }
+        { "@type": "ListItem", "position": 3, "name": <%= current_page.data.title.to_s.to_json %>, "item": <%= canonical_url.to_json %> }
         <% else %>
-        { "@type": "ListItem", "position": 2, "name": <%= current_page.data.title.to_s.to_json %>, "item": <%= (current_page.data.preferred_url || current_page_url).to_json %> }
+        { "@type": "ListItem", "position": 2, "name": <%= current_page.data.title.to_s.to_json %>, "item": <%= canonical_url.to_json %> }
         <% end %>
       ]
     }
@@ -191,7 +189,7 @@
         "url": "https://www.mathieuthomasset.fr"
       },
       "datePublished": "<%= current_page.data.date.to_date.iso8601 %>",
-      "url": <%= current_page_url.to_json %><% unless current_page.data.image_path.to_s.empty? %>,
+      "url": <%= canonical_url.to_json %><% unless current_page.data.image_path.to_s.empty? %>,
       "image": <%= current_page.data.image_path.to_s.to_json %><% end %>
     }
     </script>
