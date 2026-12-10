@@ -102,3 +102,5 @@ redirect "tentes-migrants/index.html",                                    to: "/
 redirect "philharmonie.html",                                             to: "/"
 redirect "la-plus-grande-centrale-solaire-des-pays-de-la-loire.html",    to: "/"
 redirect "inondations-paris-2016/index.html",                            to: "/"
+redirect "port-nantes-saint-nazaire.html",                              to: "/photographe-industrie-pays-de-la-loire"
+redirect "vent-vert-sur-la-reunion.html",                                to: "/publications"
