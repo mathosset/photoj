@@ -1,0 +1,433 @@
+- picture: 20260720_Humanite_960.jpg
+  caption: L'Humanité, une du 20 juillet 2026
+  vertical: "yes"
+- picture: 20260625_LOBS_960.jpg
+  caption: L'OBS, 25 juin 2026
+- picture: 20260625-LIBERATION_960.jpg
+  caption: Libération, 25 juin 2026
+- picture: 20260624_LaCroix_960.jpg
+  caption: La Croix, 24 juin 2026
+- picture: 202606_CFDTmag_960.jpg
+  caption: CFDT Magazine, juin 2026
+- picture: 20260530_OuestFrance_edition_du_soir_960.jpg
+  caption: Ouest France — édition du soir, 30 mai 2026
+- picture: 20260514_NOUVELOBS_PRINT_960.jpg
+  caption: Le Nouvel Obs, 14 mai 2026
+- picture: 20260507_Politis_960.jpg
+  caption: Politis, 7 mai 2026
+- picture: 20260410_LE-SOIR_960.jpg
+  caption: Le Soir, 10 avril 2026
+- picture: publication_156.jpg
+  caption: Télérama, 31 janvier 2026
+- picture: publication_155.jpg
+  caption: Le Courrier de l'Ouest, 28 janvier 2026
+- picture: publication_154.jpg
+  caption: La Tribune, 29 janvier 2026
+- picture: publication_157.jpg
+  caption: Les Echos, 26 novembre 2025
+- picture: publication_158.jpg
+  caption: Le Courrier de l'Ouest, 20 novembre 2025
+- picture: publication_159.jpg
+  caption: La Tribune, 30 septembre 2025
+- picture: publication_160.jpg
+  caption: CFDT Magazine, septembre-octobre 2025
+- picture: publication_161.jpg
+  caption: Télérama, 10 septembre 2025
+- picture: publication_162.jpg
+  caption: CFDT Magazine, juillet-août 2025
+- picture: publication_153.jpg
+  caption: Le Figaro, 29 juillet 2025
+- picture: publication_152.jpg
+  caption: Le Figaro, 25 juin 2025
+  # vertical: "yes" 
+- picture: publication_151.jpg
+  caption: L'Humanité magazine, 12 juin 2025
+  # vertical: "yes" 
+- picture: publication_143.jpg
+  caption: Nouvel Obs, 20 mars 2025
+  vertical: "yes" 
+- picture: publication_149.jpg
+  caption: La Gazette, 27 janvier 2025
+  # vertical: "yes" 
+- picture: publication_148.jpg
+  caption: La Tribune, 19 février 2025
+  vertical: "yes" 
+- picture: publication_146.jpg
+  caption: Le Soir, 2 février 2025
+  vertical: "yes" 
+- picture: publication_147.jpg
+  caption: La Croix, 9 janvier 2025
+  # vertical: "yes" 
+- picture: publication_145.jpg
+  caption: Le Monde, 18 décembre  2024
+  vertical: "yes" 
+- picture: publication_144.jpg
+  caption: Que Choisir, décembre  2024
+  # vertical: "yes" 
+- picture: publication_142.jpg
+  caption: Financial Times, 7 décembre  2024
+  vertical: "yes" 
+- picture: publication_137.jpg
+  caption: Le Figaro, 30 novembre 2024
+  # vertical: "yes" 
+- picture: publication_141.jpg
+  caption: Le Pélerin, 28 novembre 2024
+  # vertical: "yes" 
+- picture: publication_140.jpg
+  caption: Le Figaro, 15 novembre 2024
+  # vertical: "yes" 
+- picture: publication_136.jpg
+  caption: Le Figaro, 28 octobre 2024
+  # vertical: "yes" 
+- picture: publication_135b.jpg
+  caption: Le Figaro, 21 et 22 septembre 2024
+  # vertical: "yes" 
+- picture: publication_134B.jpg
+  caption: Les Echos, 20 et 21 septembre 2024
+  # vertical: "yes" 
+- picture: publication_130.jpg
+  caption: Politis, 18 juillet 2024
+  vertical: "yes" 
+- picture: publication_129.jpg
+  caption: Le Figaro, 1er juillet 2024
+  vertical: "yes" 
+- picture: publication_133.jpg
+  caption: Libération, 15 et 16 juin 2024
+  # vertical: "yes"
+- picture: publication_132.jpg
+  caption: Libération, 5 juin 2024
+  # vertical: "yes" 
+- picture: publication_123.jpg
+  caption: Elle Magazine, juin 2024
+  # vertical: "yes" 
+- picture: publication_127.jpg
+  caption: WestLink, juin 2024
+  vertical: "yes" 
+- picture: publication_125.jpg
+  caption: WestLink, juin 2024
+  vertical: "yes" 
+- picture: publication_124.jpg
+  caption: WestLink, juin 2024
+  # vertical: "yes" 
+- picture: publication_122.jpg
+  caption: Marianne, 16 au 22 mai 2024
+  # vertical: "yes" 
+- picture: publication_117.jpg
+  caption: JDD, 19 mai 2024
+  # vertical: "yes" 
+- picture: publication_118.jpg
+  caption: La Croix, 2 mai 2024
+  # vertical: "yes" 
+- picture: publication_119.jpg
+  caption: La Vie, 18 avril 2024
+  # vertical: "yes" 
+- picture: publication_120.jpg
+  caption: Libération, 4 avril 2024
+  # vertical: "yes" 
+- picture: publication_121.jpg
+  caption: Libération, 16&17 mars 2024
+  # vertical: "yes" 
+- picture: publication_115.jpg
+  caption: La Croix, 31 janvier 2024
+  # vertical: "yes" 
+- picture: publication_113.jpg
+  caption: Politis, 18 janvier 2024
+  # vertical: "yes" 
+- picture: publication_114B.jpg
+  caption: Le Figaro, 17 janvier 2024
+  # vertical: "yes" 
+- picture: publication_112.jpg
+  caption: Le Figaro, 14 septembre 2023
+  vertical: "yes" 
+- picture: publication_111.jpg
+  caption: Le Figaro, 29 août 2023
+  # vertical: "yes" 
+- picture: publication_110.jpg
+  caption: Le Monde, 24 août 2023
+  # vertical: "yes" 
+- picture: publication_109.jpg
+  caption: L'OBS, 24 août 2023
+  vertical: "yes" 
+- picture: publication_108.jpg
+  caption: La Croix, 5 juillet 2023
+  # vertical: "yes" 
+- picture: publication_107.jpg
+  caption: Le Courrier de l'Ouest, 2 juin 2023
+  vertical: "yes" 
+- picture: publication_105.jpg
+  caption: Santé Magazine, mai 2023
+  vertical: "yes" 
+- picture: publication_106.jpg
+  caption: La Croix, 7 avril 2023
+  # vertical: "yes" 
+- picture: publication_104.jpg
+  caption: L'Humanité, 26 février 2023
+  # vertical: "yes" 
+- picture: publication_102b.jpg
+  caption: Le Figaro, 30 novembre 2022
+  vertical: "yes" 
+- picture: publication_103.jpg
+  caption: Le Parisien, 25 octobre 2022
+  vertical: "yes" 
+- picture: publication_99.jpg
+  caption: L'Humanité, 10 août 2022
+- picture: publication_101.jpg
+  caption: Demain Vendée, septembre 2022
+- picture: publication_98.jpg
+  caption: Le Parisien, 10 août 2022
+  vertical: "yes" 
+- picture: publication_97.jpg
+  caption: Le Figaro, 9 août 2022
+- picture: publication_96.jpg
+  caption: L'OBS, 21 juillet 2022
+  # vertical: "yes" 
+- picture: publication_95.jpg
+  caption: Le Figaro, 10 juillet 2022
+- picture: publication_94.jpg
+  caption: Le Parisien, 17 juin 2022
+- picture: publication_93.jpg
+  caption: Le Figaro, 16 juin 2022
+- picture: publication_100.jpg
+  caption: Alternatives économiques, juin 2022
+- picture: publication_92.jpg
+  caption: Libération, 14 et 15 mai 2022
+  # vertical: "yes" 
+- picture: publication_116.jpg
+  caption: Le Soir, 28 février 2022
+  # vertical: "yes" 
+- picture: publication_89.jpg
+  caption: Stratégies, 21 avril 2022
+  # vertical: "yes" 
+- picture: publication_90.jpg
+  caption: Le Figaro, 24 janvier 2022
+  # vertical: "yes" 
+- picture: publication_87.jpg
+  caption: La Vie, 20 janvier 2022
+  vertical: "yes" 
+- picture: publication_88.jpg
+  caption: La Croix, 19 janvier 2022
+  # vertical: "yes" 
+# - picture: publication_86.jpg
+#   caption: France Info, 17 janvier 2022
+- picture: publication_83.jpg
+  caption: Gatopardo, 17 janvier 2022
+- picture: publication_82.jpg
+  caption: L'Echo, 4 janvier 2022
+- picture: publication_84.jpg
+  caption: CNRS Le Journal, 5 janvier 2022
+- picture: publication_85.jpg
+  caption: The Atlantic, 7 décembre 2021
+- picture: publication_79.jpg
+  caption: Mediapart, 24 novembre 2021   
+- picture: publication_81.jpg
+  caption: France Info, 14 octobre 2021
+- picture: publication_78.jpg
+  caption: Libération, 9 & 10 octobre 2021   
+- picture: publication_80.jpg
+  caption: Amnesty International, 8 octobre 2021  
+- picture: publication_76.jpg
+  caption: JDD, 26 septembre 2021
+  vertical: "yes"
+- picture: publication_77.jpg
+  caption: L'Humanité, 7 septembre 2021
+  # vertical: "yes"
+- picture: publication_75.jpg
+  caption: La Croix, 30 août 2021
+  # vertical: "yes"
+- picture: publication_74.jpg
+  caption: Le Monde, 25 & 26 juillet 2021
+  # vertical: "yes"
+- picture: publication_73.jpg
+  caption: Les ECHOS, 18 juillet 2021
+  # vertical: "yes"
+- picture: publication_72.jpg
+  caption: Le Figaro, 23 mai 2021
+  # vertical: "yes" 
+- picture: publication_71.jpg
+  caption: L'Humanité Dimanche, 6 au 11 mai 2021
+- picture: publication_69.jpg
+  caption: Les Echos, 28 avril 2021
+  # vertical: "yes" 
+- picture: publication_70.jpg
+  caption: France Info, 3 mai 2021
+- picture: publication_67.jpg
+  caption: France Info, 30 mars 2021
+- picture: publication_68.jpg
+  caption: Asia Times, 3 mars 2021
+- picture: publication_66.jpg
+  caption: Courrier International, 12 février 2021
+- picture: publication_63.jpg
+  caption: Science & Vie Hors série, février 2021
+- picture: publication_62.jpg
+  caption: France Info, 27 Janvier 2021
+- picture: publication_61.jpg
+  caption: La Croix, 28 Janvier 2021
+- picture: publication_59.jpg
+  caption: Le Figaro, 27 Janvier 2021
+  # vertical: "yes"
+- picture: publication_60.jpg
+  caption: L'OBS, 28 Janvier 2021
+- picture: publication_64.jpg
+  caption: Sciences Avenir, 20 janvier 2021
+  # vertical: "yes"
+- picture: publication_58.jpg
+  caption: 6minutos, 19 Janvier 2021
+- picture: publication_57.jpg
+  caption: France Inter, 19 Janvier 2021
+- picture: publication_56.jpg
+  caption: CIGI, 14 décembre 2020
+- picture: publication_53.jpg
+  caption: Le Figaro, 12 décembre 2020
+  # vertical: "yes" 
+- picture: publication_55.jpg
+  caption: Zeit Online, 30 novembre 2020
+- picture: publication_52.jpg
+  caption: La Croix, 2 novembre 2020
+  # vertical: "yes" 
+- picture: publication_51.jpg
+  caption: CFDT Magazine, Novembre 2020
+  # vertical: "yes" 
+- picture: publication_50.jpg
+  caption: Le Monde, 18 septembre 2020
+  # vertical: "yes" 
+- picture: publication_49.jpg
+  caption: Le Figaro, 1er septembre 2020
+  # vertical: "yes"
+- picture: publication_47B.jpg
+  caption: L'OBS, 28 mai 2020
+  # vertical: "yes" 
+- picture: publication_48B.jpg
+  caption: Le1hebdo, 20 mai 2020
+  # vertical: "yes"
+- picture: publication_46B.jpg
+  caption: Le Figaro, 13 mai 2020
+  # vertical: "yes"
+- picture: publication_45.jpg
+  caption: Le Journal du Dimanche, 3 mai 2020
+  # vertical: "yes"
+- picture: publication_44.jpg
+  caption: Famille Chrétienne, du 2 au 8 mai 2020
+  # vertical: "yes"
+- picture: publication_43.jpg
+  caption: Télérama, 15 Avril 2020
+  # vertical: "yes"
+- picture: publication_42.jpg
+  caption: CFDT Magazine, Avril 2020
+  # vertical: "yes"
+- picture: publication_41.jpg
+  caption: Famille Chrétienne, du 14 au 20 mars 2020
+- picture: publication_40.jpg
+  caption: Libération, vendredi 28 févier 2020
+- picture: publication_39.jpg
+  caption: Le Journal du Dimanche 16 févier 2020
+  # vertical: "yes"
+- picture: publication_39b.jpg
+  caption: Le Journal du Dimanche 16 févier 2020
+- picture: publication_36.jpg
+  caption: Les Cahiers Science&Vie janvier-février 2020
+- picture: publication_37.jpg
+  caption: Libération 3 janvier 2020
+- picture: publication_35.jpg
+  caption: Les Echos 10 décembre 2019
+  # vertical: "yes"
+# - picture: publication_34.jpg
+#   caption: Le P'tit Libé 7 Novembre 2019
+- picture: publication_33.jpg
+  caption: Le Parisien / Aujourd'hui en France 8 septembre 2019
+- picture: publication_32.jpg
+  caption: TELERAMA 7 Aôut 2019
+  # vertical: "yes"
+- picture: publication_30.jpg
+  caption: LA CROIX 1er Juillet 2019
+# - picture: publication_30b.jpg
+#   caption: LA-CROIX.COM 1er Juillet 2019
+  # vertical: "yes"
+- picture: publication_31.jpg
+  caption: BDO Zoom 3ème trimestre 2019
+  # vertical: "yes"
+- picture: publication_31b.jpg
+  caption: BDO Zoom 3ème trimestre 2019
+  # vertical: "yes"
+- picture: publication_54.jpg
+  caption: Maif Mag, Juin 2019
+- picture: publication_29.jpg
+  caption: LES JOURS 7 Mai 2019
+- picture: publication_28.jpg
+  caption: Les Echos Publishing 2ème trim. 2019
+- picture: publication_27.jpg
+  caption: Télérama 15 Décembre 2018
+  vertical: "yes"
+- picture: publication_26.jpg
+  caption: LSA 29 Novembre 2018
+- picture: publication_25.jpg
+  caption: LSA 28 Novembre 2018
+  vertical: "yes"
+- picture: publication_24.jpg
+  caption: LES JOURS 6 Novembre 2018
+- picture: publication_22a.jpg
+  caption: LE FIGARO 22 Octobre 2018
+  # vertical: "yes"
+- picture: publication_22.jpg
+  caption: LE FIGARO 19 Octobre 2018
+- picture: publication_23a.jpg
+  caption: FINANCIAL TIMES 18 Octobre 2018
+- picture: publication_23.jpg
+  caption: FINANCIAL TIMES 19 Octobre 2018
+- picture: publication_21.jpg
+  caption: LE PARISIEN 30 Août 2018
+- picture: publication_20.jpg
+  caption: TELERAMA 24 Juillet 2018
+# - picture: publication_19c.jpg
+#   caption: LES JOURS Juin 2018
+- picture: publication_19.jpg
+  caption: LES JOURS Juin 2018
+- picture: publication_18.jpg
+  caption: LE FIGARO du 27 Janvier 2018
+- picture: publication_18b.jpg
+  caption: LE FIGARO du 27 Janvier 2018
+# - picture: publication_17.jpg
+#   caption: LE FIGARO du 18 Janvier 2018
+- picture: publication_16.jpg
+  caption: ALTERNATIVES ECONOMIQUES N°375 de Janvier 2018
+- picture: publication_15.jpg
+  caption: LE MONITEUR N°5952 du 8 déc 2017
+- picture: publication_14.jpg
+  caption: LA CROIX N°40959 du 18/19 nov 2017
+# - picture: publication_13a.jpg
+#   caption: PELERIN N°7031 du 31 août 2017
+# - picture: publication_13b.jpg
+#   caption: PELERIN N°7031 du 31 août 2017
+- picture: publication_12.jpg
+  caption: LE PARISIEN Magazine N°22458 du 18 nov. 2016
+- picture: publication_11.jpg
+  caption: Grand Angle - PELERIN N°6967 du 9 juin 2016
+- picture: publication_06.jpg
+  caption: Grand Angle - PELERIN N°6962 du 5 mai 2016
+- picture: publication_06b.jpg
+  caption: Grand Angle - PELERIN N°6962 du 5 mai 2016
+- picture: publication_06c.jpg
+  caption: Grand Angle - PELERIN N°6962 du 5 mai 2016
+- picture: publication_07.jpg
+  caption: PELERIN N°6962 du 5 mai 2016
+- picture: publication_08.jpg
+  caption: PELERIN N°6962 du 5 mai 2016
+- picture: publication_01.jpg
+  caption: PELERIN N°6960 du 21 avril 2016
+- picture: publication_02.jpg
+  caption: PELERIN N°6958 du 7 avril 2016
+- picture: publication_10.jpg
+  caption: PELERIN N°6963 du 12 mai 2016
+- picture: publication_09.jpg
+  caption: PELERIN N°6963 du 12 mai 2016
+- picture: publication_09b.jpg
+  caption: PELERIN N°6963 du 12 mai 2016
+- picture: publication_05.jpg
+  caption: PELERIN N°6961 du 28 avril 2016
+- picture: publication_04.jpg
+  caption: PELERIN N°6956 du 24 mars 2016
+- picture: publication_03.jpg
+  caption: MEDIALIBRE EMI-CFD - avril 2016
+- picture: publication_03b.jpg
+  caption: MEDIALIBRE EMI-CFD - avril 2016
+- picture: publication_03c.jpg
+  caption: MEDIALIBRE EMI-CFD - avril 2016
