@@ -10,14 +10,8 @@ Instructions et contexte pour les sessions de travail sur ce projet.
 - **Bootstrap 3.4.1** (CDN), Font Awesome 4.7.0 (CDN)
 - **jQuery 1.12.4** (CDN), GLightbox 3.2.0, Masonry 4.2.2, imagesLoaded 4.1.4
 - **Déploiement** : GitHub Pages via middleman-deploy
-- **Push GitHub** : SSH ne fonctionne pas — toujours utiliser HTTPS avec token :
-  ```
-  GH_TOKEN=$(gh auth token) && git push "https://mathosset:${GH_TOKEN}@github.com/mathosset/photoj.git" master
-  ```
-- **Pull GitHub** : même méthode :
-  ```
-  GH_TOKEN=$(gh auth token) && git pull "https://mathosset:${GH_TOKEN}@github.com/mathosset/photoj.git" master
-  ```
+- **Push / pull GitHub** : `git push origin master` et `git pull origin master` (dépôt distant en HTTPS, identification déjà configurée, pas besoin de jeton dans la commande)
+- **Déploiement en ligne** : `bundle exec middleman deploy` (lance le build lui-même)
 - **Build** : `bundle exec middleman build`
 - **Commits** : en français, co-signed `Claude Sonnet 4.6 <noreply@anthropic.com>`
 
