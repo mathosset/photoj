@@ -4,9 +4,9 @@
     <picture class="home-hero-photo <%= 'visible' if i == 0 %>">
       <% if i == 0 %>
         <source type="image/webp" srcset="<%= hero_srcset(y.picture, y.width) %>" sizes="<%= hero_sizes %>">
-        <img src="<%= image_path(y.picture) %>" alt="<%= y.alt %>" width="<%= y.width %>" height="<%= y.height %>" fetchpriority="high">
+        <img src="<%= image_path(y.picture) %>" alt="<%= y.alt %>" width="<%= y.width %>" height="<%= y.height %>" style="object-position: <%= y.position || 'center' %>" fetchpriority="high">
       <% else %>
-        <img data-srcset="<%= hero_srcset(y.picture, y.width) %>" data-src="<%= image_path(y.picture) %>" sizes="<%= hero_sizes %>" alt="<%= y.alt %>" width="<%= y.width %>" height="<%= y.height %>">
+        <img data-srcset="<%= hero_srcset(y.picture, y.width) %>" data-src="<%= image_path(y.picture) %>" sizes="<%= hero_sizes %>" alt="<%= y.alt %>" width="<%= y.width %>" height="<%= y.height %>" style="object-position: <%= y.position || 'center' %>">
       <% end %>
     </picture>
   <% end %>

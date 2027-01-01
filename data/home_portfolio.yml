@@ -13,24 +13,24 @@
     - texte: "Photographe agricole en Vendée"
       url: /photographe-agriculture-vendee
   images:
-    - picture: GPM-port_03.jpg
-      alt: "Docker au milieu de sacs de vrac empilés, vu du dessus, port de Nantes Saint-Nazaire"
-    - picture: Gouriniere_fermes_05.jpg
-      alt: "Éleveur accroupi au milieu de ses moutons, Les Fermes de la Gourinière, Vendée"
-    - picture: min-nantes_03.jpg
-      alt: "Préparation des commandes de fruits et légumes vue du dessus, Marché d'intérêt national de Nantes"
-    - picture: LaGouriniere_Remi_03.jpg
-      alt: "Rémi façonne ses pains au fournil, Les Fermes de la Gourinière, Vendée"
-    - picture: GPM-port_12.jpg
-      alt: "Homme à la barre d'un bateau de service, port de Nantes Saint-Nazaire"
-    - picture: Maif_03.jpg
-      alt: "Salariée à son poste dans les bureaux de la MAIF à Niort"
+    - picture: GPM-port_05.jpg
+      alt: "Docker guidant un convoi exceptionnel le long d'un navire, port de Nantes Saint-Nazaire"
+    - picture: AteliersPerrault_04.jpg
+      alt: "Charpentier traçant une pièce de bois à l'atelier, Ateliers Perrault"
+    - picture: Gouriniere_fermes_09.jpg
+      alt: "Maraîchers préparant des cagettes de légumes dans une ferme en Vendée"
     - picture: graindesail_05.jpg
       alt: "Chargement de cartons à bord du voilier cargo Grain de Sail, vu du dessus, Saint-Nazaire"
-    - picture: LaGouriniere_Isabelle-Remi_26.jpg
-      alt: "Éleveuse dans l'étable au milieu de ses vaches limousines, Vendée"
-    - picture: GPM-port_20.jpg
-      alt: "Intervenants de dos sur scène face au public, événement du port de Nantes Saint-Nazaire"
+    - picture: LaGouriniere_Remi_03.jpg
+      alt: "Rémi façonne ses pains au fournil, Les Fermes de la Gourinière, Vendée"
+    - picture: Maif_04.jpg
+      alt: "Conseiller au téléphone dans les bureaux de la MAIF à Niort"
+    - picture: GPM-port_03.jpg
+      alt: "Docker au milieu de sacs de vrac empilés, vu du dessus, port de Nantes Saint-Nazaire"
+    - picture: MAN-01.jpg
+      alt: "Technicien devant un moteur industriel bâché sur un quai de chargement"
+    - picture: capacites_02.jpg
+      alt: "Séminaire d'équipe de Capacités, filiale de l'Université de Nantes"
 
 - id: portraits
   onglet: "Portraits"
@@ -41,22 +41,22 @@
     - texte: "Portrait LinkedIn professionnel en Vendée"
       url: /portrait-linkedin-professionnel-vendee
   images:
-    - picture: portrait-frere-christophe.jpg
-      alt: "Portrait de Frère Christophe dans le cloître de l'abbaye de Ligugé"
-    - picture: portrait-jlbidet.jpg
-      alt: "Portrait de Jean-Louis Bidet, chef d'atelier aux Ateliers Perrault, pour le Financial Times"
     - picture: apmsl_01.jpg
       alt: "Portrait de groupe de trois membres de l'APMSL, en studio mobile"
+    - picture: LaGouriniere_PAUL_05.jpg
+      alt: "Portrait de Paul, éleveur de porcs en Vendée, accoudé à l'enclos de ses cochons"
     - picture: cogelec_01.jpg
       alt: "Portrait de Roger Leclerc, PDG de Cogelec, pour Les Echos Publishing"
-    - picture: Gouriniere_fermes_11.jpg
-      alt: "Portrait de Frédéric Rossignol, de sa femme et de leur équipe avec leurs ânes, Les Fermes de la Gourinière"
-    - picture: FT-medef_04A.jpg
-      alt: "Portrait de Roland Besnard, PDG de Bouyer Leroux, pour le Financial Times"
     - picture: portrait_stephane-geffroy2.jpg
       alt: "Portrait de Stéphane Geffroy, auteur du livre À l'abattoir, dans un fauteuil rouge"
-    - picture: LaGouriniere_PAUL_04.jpg
-      alt: "Portrait de Paul, éleveur de porcs en Vendée"
+    - picture: FT-medef_04A.jpg
+      alt: "Portrait de Roland Besnard, PDG de Bouyer Leroux, pour le Financial Times"
+    - picture: LaGouriniere_PAUL_10.jpg
+      alt: "Portrait de Michel à l'atelier de transformation, Les Fermes de la Gourinière, Vendée"
+    - picture: portrait-jlbidet.jpg
+      alt: "Portrait de Jean-Louis Bidet, chef d'atelier aux Ateliers Perrault, pour le Financial Times"
+    - picture: Gouriniere_fermes_11.jpg
+      alt: "Portrait de Frédéric Rossignol, de sa femme et de leur équipe avec leurs ânes, Les Fermes de la Gourinière"
     - picture: globetrotters-1.jpg
       alt: "Portrait d'une voyageuse attablée avec son sac à dos"
 
