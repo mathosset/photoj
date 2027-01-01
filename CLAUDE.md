@@ -8,7 +8,7 @@ Instructions et contexte pour les sessions de travail sur ce projet.
 
 - **Middleman 4.6.2** (Ruby, site statique)
 - **Bootstrap 3.4.1** (CDN), Font Awesome 4.7.0 (CDN)
-- **jQuery 1.12.4** (CDN), GLightbox 3.2.0, Masonry 4.2.2, imagesLoaded 4.1.4
+- **jQuery 3.7.1** (CDN), GLightbox 3.2.0, Masonry 4.2.2, imagesLoaded 4.1.4
 - **Déploiement** : GitHub Pages via middleman-deploy
 - **Push / pull GitHub** : `git push origin master` et `git pull origin master` (dépôt distant en HTTPS, identification déjà configurée, pas besoin de jeton dans la commande)
 - **Déploiement en ligne** : `bundle exec middleman deploy` (lance le build lui-même)
@@ -24,6 +24,24 @@ Instructions et contexte pour les sessions de travail sur ce projet.
 - **Lambda ERB** : dans les templates ERB, utiliser `_mtime = ->(path) { ... }` et non `def _mtime` (les méthodes `def` ne fonctionnent pas dans le contexte ERB de Middleman)
 - **Données avec tirets** : les fichiers data avec tirets (`artisan-vendee.yml`) ne sont pas accessibles via `data.artisan_vendee` — toujours nommer les fichiers data avec des **underscores** (`artisan_vendee.yml`)
 - **Espaces insécables** : certains fichiers source contiennent des `\u00a0` (non-breaking spaces) hérités — si un Edit échoue sur une correspondance, réécrire le fichier entier avec Write
+
+---
+
+## Page d'accueil
+
+Photos et textes se changent dans quatre fichiers de données, sans toucher au HTML. Gabarits : `source/layouts/_home_*.erb` ; styles : `source/stylesheets/layout/home.css`.
+
+| Fichier | Contenu |
+|---|---|
+| `data/home_hero.yml` | Accroche, H1 (un seul sur la page) et photos d'ouverture. `width` et `height` = taille réelle de l'original ; `position` (facultatif) règle le recadrage, surtout sur téléphone |
+| `data/home_presse.yml` | Titres de presse du bandeau et ligne de diffusion |
+| `data/home_portfolio.yml` | Les trois onglets : titre, lien, bouton et 9 images chacun. `images` est recadré en 3:2, `pages` (presse) ne l'est jamais |
+| `data/home_tirage.yml` | Section tirages : photo, texte et bouton |
+
+- Le texte de présentation reste dans `source/index.html.erb`
+- Une photo d'ouverture a besoin de ses variantes WebP `_720`, `_960`, `_1440` et de l'original en `.webp`
+- `carousel.css` impose `height: 100%` à tout `.active` : garder la règle `.home-portfolio .active { height: auto; }`
+- `data/home.yml` et `data/homecards.yml` ne servent plus à l'accueil, conservés au cas où le bloc Actualités reviendrait
 
 ---
 
@@ -66,11 +84,8 @@ Instructions et contexte pour les sessions de travail sur ce projet.
 ### Immédiat — En suspens
 - **Galerie `/photographe-la-roche-sur-yon`** : utilise actuellement `data.vendee` (galerie générale). L'utilisateur a indiqué avoir fait sa sélection de son côté mais aucune galerie dédiée `roche_sur_yon.yml` n'a été créée. À confirmer si une galerie dédiée est souhaitée.
 
-### Phase 2 dépendances — À faire plus tard
-- **Migration jQuery 1.12.4 → 3.7.1** (CVE actives)
-  - Le code `all.js` est compatible jQuery 3 (utilise `.on()`, `.length`, `.attr()`)
-  - Tester manuellement après migration : carousel Bootstrap, galerie tirages (GLightbox/swipebox), Masonry sur /publications, formulaire contact
-  - Simple changement de CDN dans `source/layouts/layout.erb`
+### Phase 2 dépendances — COMPLET
+- **jQuery 1.12.4 → 3.7.1** : migration faite le 7 mars 2026 (commit 480f381), chargé par CDN dans `source/layouts/layout.erb`
 
 ### Audit SEO Étape 3 — COMPLET
 
@@ -108,6 +123,6 @@ Instructions et contexte pour les sessions de travail sur ce projet.
 | Galeries dédiées par page | Chaque nouvelle page SEO locale a son propre fichier yml (`artisan_vendee.yml`, `agriculture_vendee.yml`) plutôt que de réutiliser un yml partagé |
 | `/photographe-nantes` 100% B2B | Toute référence au mariage et aux particuliers supprimée — ne pas réintroduire |
 | Portfolio mariage supprimé | Le lien `Portfolio_Mariage_MThomasset.pdf` retiré de `/photographe-nantes` |
-| jQuery migration différée | La migration 1.12.4 → 3.7.1 est volontairement reportée — ne pas la faire sans tests manuels complets |
+| jQuery 3.7.1 | Version en place depuis mars 2026 — ne pas revenir à la 1.12.4 (CVE) |
 | Sitemap dynamique | Le sitemap est généré par ERB depuis les fichiers source — ne pas créer de sitemap statique |
 | Commits en français | Messages de commit en français, toujours co-signés Claude Sonnet 4.6 |
