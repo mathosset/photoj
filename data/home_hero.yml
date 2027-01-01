@@ -1,0 +1,15 @@
+accroche: "Je photographie celles et ceux qui travaillent, et les territoires qui produisent."
+h1: "Photographe en Vendée et à Nantes : reportage d'entreprise, portrait et presse"
+images:
+  - picture: GPM-port_05.jpg
+    width: 2000
+    height: 1332
+    alt: "Docker guidant un convoi exceptionnel le long d'un navire, port de Nantes Saint-Nazaire"
+  - picture: GPM-port_13.jpg
+    width: 1600
+    height: 1066
+    alt: "Soudeur au travail sur le port de Nantes Saint-Nazaire"
+  - picture: Gouriniere_fermes_10.jpg
+    width: 2000
+    height: 1334
+    alt: "Deux éleveurs de dos face à leurs vaches limousines, Les Fermes de la Gourinière, Vendée"

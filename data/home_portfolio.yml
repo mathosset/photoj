@@ -1,0 +1,95 @@
+- id: entreprises
+  onglet: "Entreprises"
+  titre: "Reportage photo en entreprise, industrie et artisanat, en Vendée et à Nantes"
+  lien: /entreprise
+  bouton: "Voir les reportages en entreprise"
+  liens:
+    - texte: "Photographe industriel en Vendée"
+      url: /photographe-industriel-vendee
+    - texte: "Photographe corporate à Nantes"
+      url: /photographe-corporate-nantes
+    - texte: "Photographe d'artisans en Vendée"
+      url: /photographe-artisan-vendee
+    - texte: "Photographe agricole en Vendée"
+      url: /photographe-agriculture-vendee
+  images:
+    - picture: GPM-port_03.jpg
+      alt: "Docker au milieu de sacs de vrac empilés, vu du dessus, port de Nantes Saint-Nazaire"
+    - picture: Gouriniere_fermes_05.jpg
+      alt: "Éleveur accroupi au milieu de ses moutons, Les Fermes de la Gourinière, Vendée"
+    - picture: min-nantes_03.jpg
+      alt: "Préparation des commandes de fruits et légumes vue du dessus, Marché d'intérêt national de Nantes"
+    - picture: LaGouriniere_Remi_03.jpg
+      alt: "Rémi façonne ses pains au fournil, Les Fermes de la Gourinière, Vendée"
+    - picture: GPM-port_12.jpg
+      alt: "Homme à la barre d'un bateau de service, port de Nantes Saint-Nazaire"
+    - picture: Maif_03.jpg
+      alt: "Salariée à son poste dans les bureaux de la MAIF à Niort"
+    - picture: graindesail_05.jpg
+      alt: "Chargement de cartons à bord du voilier cargo Grain de Sail, vu du dessus, Saint-Nazaire"
+    - picture: LaGouriniere_Isabelle-Remi_26.jpg
+      alt: "Éleveuse dans l'étable au milieu de ses vaches limousines, Vendée"
+    - picture: GPM-port_20.jpg
+      alt: "Intervenants de dos sur scène face au public, événement du port de Nantes Saint-Nazaire"
+
+- id: portraits
+  onglet: "Portraits"
+  titre: "Portraits de dirigeants, d'artisans et d'équipes, en Vendée et dans le Grand Ouest"
+  lien: /portraits
+  bouton: "Voir les portraits"
+  liens:
+    - texte: "Portrait LinkedIn professionnel en Vendée"
+      url: /portrait-linkedin-professionnel-vendee
+  images:
+    - picture: portrait-frere-christophe.jpg
+      alt: "Portrait de Frère Christophe dans le cloître de l'abbaye de Ligugé"
+    - picture: portrait-jlbidet.jpg
+      alt: "Portrait de Jean-Louis Bidet, chef d'atelier aux Ateliers Perrault, pour le Financial Times"
+    - picture: apmsl_01.jpg
+      alt: "Portrait de groupe de trois membres de l'APMSL, en studio mobile"
+    - picture: cogelec_01.jpg
+      alt: "Portrait de Roger Leclerc, PDG de Cogelec, pour Les Echos Publishing"
+    - picture: Gouriniere_fermes_11.jpg
+      alt: "Portrait de Frédéric Rossignol, de sa femme et de leur équipe avec leurs ânes, Les Fermes de la Gourinière"
+    - picture: FT-medef_04A.jpg
+      alt: "Portrait de Roland Besnard, PDG de Bouyer Leroux, pour le Financial Times"
+    - picture: portrait_stephane-geffroy2.jpg
+      alt: "Portrait de Stéphane Geffroy, auteur du livre À l'abattoir, dans un fauteuil rouge"
+    - picture: LaGouriniere_PAUL_04.jpg
+      alt: "Portrait de Paul, éleveur de porcs en Vendée"
+    - picture: globetrotters-1.jpg
+      alt: "Portrait d'une voyageuse attablée avec son sac à dos"
+
+- id: presse
+  onglet: "Presse"
+  titre: "Photographe de presse : publications nationales et internationales"
+  lien: /publications
+  bouton: "Voir toutes les publications"
+  pages:
+    - picture: publications/20260720_Humanite_960.jpg
+      alt: "Une de L'Humanité, 20 juillet 2026"
+      legende: "L'Humanité, 20 juillet 2026"
+    - picture: publications/publication_142.jpg
+      alt: "Page du Financial Times sur la reconstruction de Notre-Dame, 7 décembre 2024"
+      legende: "Financial Times, 7 décembre 2024"
+    - picture: publications/publication_137.jpg
+      alt: "Couverture du Figaro Magazine, 30 novembre 2024"
+      legende: "Le Figaro Magazine, 30 novembre 2024"
+    - picture: publications/20260923_LaTribune_960.jpg
+      alt: "Une de La Tribune, 23 septembre 2026"
+      legende: "La Tribune, 23 septembre 2026"
+    - picture: publications/20260625-LIBERATION_960.jpg
+      alt: "Page de Libération, 25 juin 2026"
+      legende: "Libération, 25 juin 2026"
+    - picture: publications/publication_145.jpg
+      alt: "Page Économie et entreprise du Monde, 18 décembre 2024"
+      legende: "Le Monde, 18 décembre 2024"
+    - picture: publications/publication_156.jpg
+      alt: "Page de Télérama, 31 janvier 2026"
+      legende: "Télérama, 31 janvier 2026"
+    - picture: publications/20261224_LeFigaro_960.jpg
+      alt: "Page Société du Figaro, 24 décembre 2026"
+      legende: "Le Figaro, 24 décembre 2026"
+    - picture: publications/publication_143.jpg
+      alt: "Page Enquête du Nouvel Obs, 20 mars 2025"
+      legende: "Le Nouvel Obs, 20 mars 2025"
