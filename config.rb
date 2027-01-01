@@ -56,6 +56,22 @@ helpers do
     sources.any? ? "<picture>#{sources.join}#{img}</picture>" : img
   end
 
+  # Accueil : variantes WebP de la photo d'ouverture, original compris
+  def hero_srcset(source, largeur)
+    dir  = File.join(app.root, 'source', 'images')
+    base = source.sub(/\.(jpe?g|png)$/i, '')
+    set  = [720, 960, 1440]
+           .select { |w| w < largeur && File.exist?(File.join(dir, "#{base}_#{w}.webp")) }
+           .map    { |w| "#{image_path("#{base}_#{w}.webp")} #{w}w" }
+    set << "#{image_path("#{base}.webp")} #{largeur}w" if File.exist?(File.join(dir, "#{base}.webp"))
+    set.join(', ')
+  end
+
+  # La photo couvre l'écran en 3:2 : sur mobile, sa largeur utile dépend de la hauteur
+  def hero_sizes
+    "(min-aspect-ratio: 3/2) 100vw, 150vh"
+  end
+
   def webp_image_path(source)
     webp_source = source.sub(/\.(jpe?g|png)$/i, '.webp')
     webp_file = File.join(app.root, 'source', 'images', webp_source)
