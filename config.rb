@@ -72,6 +72,22 @@ helpers do
     "(min-aspect-ratio: 3/2) 100vw, 150vh"
   end
 
+  # Adresse absolue d'une image, avec l'empreinte ajoutée au build.
+  # Accepte "moi.jpg", "/images/moi.jpg" ou une adresse complète du site.
+  # Ne pas écrire "https://..." + image_path : relative_assets casse l'adresse.
+  def image_url_absolue(chemin)
+    base    = data.site.url.to_s.chomp('/')
+    relatif = chemin.to_s.sub(%r{\Ahttps?://(?:www\.)?mathieuthomasset\.fr(?=/)}, '')
+    return relatif if relatif =~ %r{\A(?:https?:)?//}
+
+    relatif   = relatif.sub(%r{\A/?(?:images/)?}, 'images/')
+    ressource = app.sitemap.find_resource_by_path(relatif)
+    return "#{base}#{ressource.url}" if ressource
+
+    app.logger.warn "image_url_absolue : image introuvable, #{relatif} (page #{current_page.path})"
+    "#{base}/#{relatif}"
+  end
+
   def webp_image_path(source)
     webp_source = source.sub(/\.(jpe?g|png)$/i, '.webp')
     webp_file = File.join(app.root, 'source', 'images', webp_source)

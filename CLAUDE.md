@@ -20,6 +20,7 @@ Instructions et contexte pour les sessions de travail sur ce projet.
 ## Conventions importantes
 
 - **URLs canoniques** : `preferred_url` dans le frontmatter de chaque page (format `https://`)
+- **Adresses absolues d'images** (balises de partage, JSON-LD) : toujours `image_url_absolue("moi.jpg")` (helper de `config.rb`), jamais `"https://..." + image_path` ni une adresse écrite en dur — l'empreinte du build et `relative_assets` cassent l'adresse
 - **Détection articles blog** : `current_page.data.date` — présent uniquement dans les articles de blog, jamais dans les pages statiques
 - **Lambda ERB** : dans les templates ERB, utiliser `_mtime = ->(path) { ... }` et non `def _mtime` (les méthodes `def` ne fonctionnent pas dans le contexte ERB de Middleman)
 - **Données avec tirets** : les fichiers data avec tirets (`artisan-vendee.yml`) ne sont pas accessibles via `data.artisan_vendee` — toujours nommer les fichiers data avec des **underscores** (`artisan_vendee.yml`)

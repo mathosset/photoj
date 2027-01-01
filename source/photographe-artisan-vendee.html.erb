@@ -15,7 +15,7 @@ preferred_url: "https://www.mathieuthomasset.fr/photographe-artisan-vendee"
   "hasPart": [
     <% data.artisan_vendee.each_with_index do |y, i| %>{
       "@type": "ImageObject",
-      "url": "https://www.mathieuthomasset.fr<%= image_path(y.picture) %>",
+      "url": <%= image_url_absolue(y.picture).to_json %>,
       "name": <%= y.caption.to_s.to_json %>,
       "width": <%= (y.vertical == "yes") ? 640 : 960 %>,
       "height": <%= (y.vertical == "yes") ? 960 : 640 %>,

@@ -8,7 +8,7 @@
   "@type" => "Product",
   "name" => "#{tirage.title} \u2014 Tirage photographique d'art",
   "description" => tirage.description.strip,
-  "image" => "https://www.mathieuthomasset.fr#{image_path("tirages/#{tirage.original}")}",
+  "image" => image_url_absolue("tirages/#{tirage.original}"),
   "brand" => { "@type" => "Brand", "name" => "Mathieu Thomasset" },
   "offers" => {
     "@type" => "AggregateOffer",
