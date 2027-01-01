@@ -56,6 +56,44 @@ $(document).ready(function() {
     items: 9
   });
 
+  // === Photos d'ouverture de l'accueil : fondu toutes les 6 secondes ===
+  var $photos = $('.home-hero-photo');
+  if ($photos.length > 1) {
+    $(window).on('load', function() {
+      // les photos suivantes ne sont chargées qu'une fois la page affichée
+      $photos.find('img[data-srcset]').each(function() {
+        this.srcset = this.dataset.srcset;
+        this.src = this.dataset.src;
+      });
+      var $points = $('.home-hero-points').addClass('actif').find('button');
+      var courante = 0;
+      var afficher = function(n) {
+        courante = n;
+        $photos.removeClass('visible').eq(n).addClass('visible');
+        $points.attr('aria-pressed', 'false').eq(n).attr('aria-pressed', 'true');
+      };
+      var minuterie = null;
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        minuterie = setInterval(function() {
+          var suivante = (courante + 1) % $photos.length;
+          var img = $photos.eq(suivante).find('img')[0];
+          if (img.complete && img.naturalWidth > 0) { afficher(suivante); }
+        }, 6000);
+      }
+      // un clic sur un point affiche la photo et arrête le défilement
+      $points.on('click', function() {
+        clearInterval(minuterie);
+        afficher($points.index(this));
+      });
+    });
+  }
+
+  // === Onglets de l'accueil : état lu par les lecteurs d'écran ===
+  $('.home-onglets a[data-toggle="tab"]').on('shown.bs.tab', function(e) {
+    $(e.target).attr('aria-selected', 'true');
+    $(e.relatedTarget).attr('aria-selected', 'false');
+  });
+
   // Navbar color for homepage
   if (window.location.pathname === '/') {
     $("#transparent").css("background-color", "transparent");
