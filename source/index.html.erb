@@ -5,50 +5,18 @@ preferred_url: "https://www.mathieuthomasset.fr"
 ---
 
 <% content_for :head do %>
-  <% first_slide = (data.home || []).first %>
-  <% if first_slide %>
-  <link rel="preload" as="image" href="<%= image_path(first_slide.picture) %>" fetchpriority="high">
-  <% end %>
+  <link rel="preload" as="image" type="image/webp" imagesrcset="<%= hero_srcset(data.home_hero.images.first.picture, data.home_hero.images.first.width) %>" imagesizes="<%= hero_sizes %>" fetchpriority="high">
 <% end %>
 
-<header id="myCarousel" class="carousel slide">
-    <!-- Indicators -->
-    <!--
-    <ol class="carousel-indicators">
-      <% (data.home || []).each_with_index do |y, index| %>
-        <li data-target="#myCarousel" data-slide-to="<%= index %>" class="<%= 'active' if index == 0 %>"></li>
-      <% end %>
-    </ol>
-    -->
-    <!-- Wrapper for Slides -->
-    <div class="carousel-inner">
-      <% (data.home || []).each_with_index do |y, index| %>
-        <div class="item <%= 'active' if index == 0 %>">
-          <div class="fill" style="background-image:url('../images/<%= y.picture %>');"></div>
-          <div class="carousel-caption">
-            <h2><%= y.title.upcase %></h2>
-            <h3><%= y.subtitle %></h3>
-            <div class="spacer"></div>
-            <a href="<%= y.page %>" class="btn-medium"><%= y.category %></a>
-          </div>
-        </div>
-      <% end %>
-    </div>
-    <!-- Controls -->
-    <!--
-    <a class="left carousel-control" href="#myCarousel" data-slide="prev">
-        <span class="icon-prev"></span>
-    </a>
-    <a class="right carousel-control" href="#myCarousel" data-slide="next">
-        <span class="icon-next" aria-hidden="true"></span>
-    </a>
-    -->
-</header>
+<%= partial 'layouts/home_hero' %>
+<%= partial 'layouts/home_presse' %>
+<%= partial 'layouts/home_portfolio' %>
+
 <section class="home-intro">
   <div class="container">
     <div class="row">
       <div class="col-sm-3">
-        <h1>Photographe portrait & reportage en Vendée — Entreprises, presse & institutions</h1>
+        <h2 class="home-intro-titre">Un photographe documentaire basé à Montaigu-Vendée</h2>
       </div>
       <div class="col-sm-4">
       <p><span id="uk">Mathieu THOMASSET</span> est un photographe membre du <span id="uk">Studio HANS LUCAS</span> et de la <span id="uk">SAIF</span> - Société des Auteurs des arts visuels et de l'Image Fixe.</p>
@@ -63,61 +31,5 @@ preferred_url: "https://www.mathieuthomasset.fr"
     </div>
   </div>
 </section>
-<section class="home-tirages">
-  <div class="container-fluid text-center">
-    <h2>TIRAGES D’ART</h2>
-    <p class="intro">
-      Découvrez une sélection de mes photographies, tirages originaux en
-      <strong>éditions limitées</strong>, signés et numérotés.
-    </p>
-    <div class="row tirages-preview">
-      <% data.tirages.first(3).each do |t| %>
-        <div class="col-sm-4 tirage-card">
-          <a href="/tirages/<%= t.id %>" class="tirage-link">
-            <div class="tirage-square">
-              <div class="tirage-frame">
-                <%= picture_tag "tirages/#{t.original}", class: "tirage-img", alt: t.alt || "#{t.title} — #{t.year}" , loading: "lazy" %>
-              </div>
-            </div>
-            <h3 class="tirage-title"><%= t.title %></h3>
-          </a>
-        </div>
-      <% end %>
-    </div>
-    <a href="/tirages" class="btn-modern">
-      <i class="fa fa-camera"></i> Voir la galerie complète
-    </a>
-    <div class="spacer"></div>
-  </div>
-</section>
-<div class="mid-spacer">
-<div class="container">
-  <div class="spacer"></div>
-  <h2>ACTUALITES</h2>
-  <div class="spacer"></div>
-  <div class="row">
-    <% (data.homecards || []).each_with_index do |y, index| %>
-      <div class="col-xs-12 col-sm-4">
-        <div class="card" style="background-image: linear-gradient(rgba(0,0,0,0.15), rgba(0,0,0,0.1)), url('images/<%= y.picture %>');">
-          <div class="card-category"><%= y.category.upcase %></div>
-          <div class="card-description">
-            <h2><%= y.title.upcase %></h2>
-            <p><%= y.caption %></p>
-          </div>
-          <a class="card-link" href="<%= y.page %>" ></a>
-        </div>
-        <div class="spacer"></div>
-      </div>
-    <% end %>
-  </div>
-  <div class="spacer"></div>
-</div>
-<div class="container">
-  <h2>PUBLICATIONS PRESSE</h2>
-  <div class="row">
-    <div class="col-sm-12">
-      <p><%= partial 'layouts/bofpublications' %></p>
-      <p class="text-center"><a href="/publications" class="btn-modern"><i class="fa fa-th" aria-hidden="true"></i> Voir toutes les publications presse</a></p>
-    </div>
-  </div>
-</div>
+
+<%= partial 'layouts/home_tirage' %>

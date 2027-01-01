@@ -1,0 +1,39 @@
+<section class="home-portfolio" id="portfolio">
+  <div class="container">
+    <ul class="nav home-onglets" role="tablist">
+      <% data.home_portfolio.each_with_index do |o, i| %>
+        <li role="presentation" class="onglet-<%= o.id %> <%= 'active' if i == 0 %>">
+          <a href="#<%= o.id %>" id="onglet-<%= o.id %>" role="tab" data-toggle="tab" aria-controls="<%= o.id %>" aria-selected="<%= i == 0 %>"><span class="home-onglet-num">0<%= i + 1 %>.</span> <%= o.onglet %></a>
+        </li>
+      <% end %>
+    </ul>
+    <div class="tab-content">
+      <% data.home_portfolio.each_with_index do |o, i| %>
+        <div role="tabpanel" class="tab-pane <%= 'active' if i == 0 %>" id="<%= o.id %>" aria-labelledby="onglet-<%= o.id %>">
+          <h2 class="home-portfolio-titre"><%= o.titre %></h2>
+          <% [[o.images, ''], [o.pages, 'home-grille-pages']].each do |liste, classe| %>
+            <% next unless liste %>
+            <div class="home-grille <%= classe %>">
+              <% liste.each do |y| %>
+                <figure>
+                  <a href="<%= image_path(y.picture) %>" class="glightbox" data-gallery="accueil-<%= o.id %>" data-title="<%= y.legende || y.alt %>">
+                    <%= picture_tag y.picture, alt: y.alt, loading: "lazy", sizes: "(max-width: 767px) 50vw, 380px" %>
+                  </a>
+                  <% if y.legende %><figcaption><%= y.legende %></figcaption><% end %>
+                </figure>
+              <% end %>
+            </div>
+          <% end %>
+          <p class="text-center"><a href="<%= o.lien %>" class="btn-modern"><%= o.bouton %></a></p>
+          <% if o.liens %>
+            <ul class="home-liens">
+              <% o.liens.each do |l| %>
+                <li><a href="<%= l.url %>"><%= l.texte %></a></li>
+              <% end %>
+            </ul>
+          <% end %>
+        </div>
+      <% end %>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,11 @@
+<section class="home-presse" aria-label="Publications presse">
+  <div class="container">
+    <p class="home-presse-intro">Publié dans</p>
+    <ul class="home-presse-titres">
+      <% data.home_presse.titres.each do |t| %>
+        <li><%= t %></li>
+      <% end %>
+    </ul>
+    <p class="home-presse-diffusion">Diffusion : <%= data.home_presse.diffusion %></p>
+  </div>
+</section>

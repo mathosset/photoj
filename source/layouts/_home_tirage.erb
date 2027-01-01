@@ -1,0 +1,14 @@
+<% t = data.home_tirage %>
+<section class="home-tirage">
+  <div class="home-tirage-image">
+    <a href="<%= t.lien %>" tabindex="-1">
+      <%= picture_tag t.picture, alt: t.alt, width: 1600, height: 1066, loading: "lazy" %>
+    </a>
+  </div>
+  <div class="home-tirage-texte">
+    <p class="home-tirage-surtitre"><%= t.surtitre %></p>
+    <h2><%= t.titre %></h2>
+    <p><%= t.texte %></p>
+    <p><a href="<%= t.lien %>" class="btn-modern"><%= t.bouton %></a></p>
+  </div>
+</section>

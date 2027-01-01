@@ -1,0 +1,26 @@
+<% h = data.home_hero %>
+<section class="home-hero">
+  <% h.images.each_with_index do |y, i| %>
+    <picture class="home-hero-photo <%= 'visible' if i == 0 %>">
+      <% if i == 0 %>
+        <source type="image/webp" srcset="<%= hero_srcset(y.picture, y.width) %>" sizes="<%= hero_sizes %>">
+        <img src="<%= image_path(y.picture) %>" alt="<%= y.alt %>" width="<%= y.width %>" height="<%= y.height %>" fetchpriority="high">
+      <% else %>
+        <img data-srcset="<%= hero_srcset(y.picture, y.width) %>" data-src="<%= image_path(y.picture) %>" sizes="<%= hero_sizes %>" alt="<%= y.alt %>" width="<%= y.width %>" height="<%= y.height %>">
+      <% end %>
+    </picture>
+  <% end %>
+  <div class="home-hero-texte">
+    <p class="home-hero-accroche"><%= h.accroche %></p>
+    <h1><%= h.h1 %></h1>
+    <p class="home-hero-actions">
+      <a href="#portfolio" class="home-hero-btn home-hero-btn-plein">Voir le travail</a>
+      <a href="/demande-de-contact" class="home-hero-btn">Demander un devis</a>
+    </p>
+  </div>
+  <div class="home-hero-points">
+    <% h.images.each_with_index do |y, i| %>
+      <button type="button" aria-label="Afficher la photo <%= i + 1 %> sur <%= h.images.size %>" aria-pressed="<%= i == 0 %>"></button>
+    <% end %>
+  </div>
+</section>
