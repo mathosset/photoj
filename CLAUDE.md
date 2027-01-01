@@ -126,4 +126,5 @@ Photos et textes se changent dans quatre fichiers de données, sans toucher au H
 | Portfolio mariage supprimé | Le lien `Portfolio_Mariage_MThomasset.pdf` retiré de `/photographe-nantes` |
 | jQuery 3.7.1 | Version en place depuis mars 2026 — ne pas revenir à la 1.12.4 (CVE) |
 | Sitemap dynamique | Le sitemap est généré par ERB depuis les fichiers source — ne pas créer de sitemap statique |
+| Images `grasla*` à garder | Plus utilisées depuis le retrait de `/exposition-voie` (janvier 2027), mais réservées à une future série de tirages — ne pas les supprimer lors d'un ménage des images inutilisées |
 | Commits en français | Messages de commit en français, toujours co-signés Claude Sonnet 4.6 |
