@@ -1,0 +1,69 @@
+# Page /portraits : textes, photos, références et FAQ (gabarit : source/layouts/_page_vitrine.erb)
+h1: "Photographe portrait en Vendée"
+intro: "Basé à Montaigu-Vendée, je réalise des portraits corporate et de presse : dirigeants, équipes, artisans, éleveurs, auteurs. Je viens dans votre entreprise ou votre institution, partout dans le Grand Ouest, en lumière naturelle ou avec un studio mobile."
+portfolio: /images/Portfolio_Portrait_MThomasset.pdf
+photos: # "vertical: true" : la photo occupe deux cases en hauteur. Total à garder : 18 cases
+  - picture: apmsl_01.jpg
+    alt: "Portrait de groupe de trois membres de l'APMSL, en studio mobile"
+  - picture: LaGouriniere_PAUL_05.jpg
+    alt: "Portrait de Paul, éleveur de porcs en Vendée, accoudé à l'enclos de ses cochons"
+  - picture: cogelec_03.jpg
+    alt: "Portrait de Roger Leclerc, PDG de Cogelec, pour Les Echos Publishing"
+    vertical: true
+  - picture: portrait-jlbidet.jpg
+    alt: "Portrait de Jean-Louis Bidet, chef d'atelier aux Ateliers Perrault, pour le Financial Times"
+  - picture: globetrotters-1.jpg
+    alt: "Portrait d'une voyageuse attablée avec son sac à dos"
+  - picture: portrait-frere-christophe.jpg
+    alt: "Portrait de Frère Christophe dans le cloître de l'abbaye de Ligugé"
+  - picture: portrait_stephane-geffroy.jpg
+    alt: "Portrait de Stéphane Geffroy, auteur du livre À l'abattoir, dans un fauteuil rouge"
+  - picture: LaGouriniere_PAUL_10.jpg # montre bien Michel, malgré son nom
+    alt: "Portrait de Michel à l'atelier de transformation, Les Fermes de la Gourinière, Vendée"
+  - picture: Gouriniere_fermes_11.jpg
+    alt: "Portrait de Frédéric Rossignol, de sa femme et de leur équipe avec leurs ânes, Les Fermes de la Gourinière"
+  - picture: portrait-virage_01.jpg
+    alt: "Portrait d'un salarié de Virage Group à Nantes, en studio mobile"
+  - picture: FT-medef_04A.jpg
+    alt: "Portrait de Roland Besnard, PDG de Bouyer Leroux, pour le Financial Times"
+  - picture: pelerin_03.jpg
+    alt: "Portrait du Père Sébastien Antoni, assomptionniste, bras levés au milieu du studio"
+  - picture: LaGouriniere_Remi_05.jpg
+    alt: "Portrait de Rémi devant son four à pain, Les Fermes de la Gourinière, Vendée"
+  - picture: LaGouriniere_Yannick_01.jpg
+    alt: "Portrait de Yannick, éleveur de volailles bio en Vendée, une poule dans les bras"
+  - picture: portraitjulien-2.jpg
+    alt: "Portrait de Julien, circassien, le regard levé, en studio"
+  - picture: portrait-geberowicz.jpg
+    alt: "Portrait de Bernard Geberowicz, auteur, en studio"
+  - picture: angel2.jpg
+    alt: "Portrait d'une femme de profil dans une lumière rasante"
+texte:
+  titre: "Un portrait, là où vous travaillez"
+  paragraphes:
+    - "Un atelier, un bureau, une étable : le lieu raconte déjà une partie de la personne. Je m'appuie dessus pour faire des portraits ancrés dans le réel, où l'on reconnaît un regard et une présence."
+    - 'Vos portraits servent à votre site, à vos communiqués de presse, à votre rapport annuel ou à votre <a href="/portrait-linkedin-professionnel-vendee">profil LinkedIn</a>. Je travaille aussi avec <a href="/photographe-artisan-vendee">les artisans</a> et <a href="/photographe-agriculture-vendee">le monde agricole</a>, et je réalise des <a href="/entreprise">reportages en entreprise</a>.'
+equipe:
+  titre: "Toute une équipe, dans vos locaux"
+  texte: "J'installe un fond et des éclairages chez vous. Chacun passe à son tour, et l'ensemble garde la même lumière, du dirigeant au dernier arrivé."
+  points:
+    - "Portraits pour votre site, votre organigramme et LinkedIn"
+    - "Fichiers prêts pour le web et l'impression"
+    - "Droits d'utilisation adaptés à vos supports"
+  bouton: "Parler de votre équipe"
+  picture: planche-contact_02.jpg
+  alt: "Seize portraits de salariés réalisés avec le même fond et la même lumière"
+faq:
+  - question: "Combien coûte un portrait corporate en Vendée ?"
+    reponse: "Le tarif dépend du nombre de personnes, du lieu et du temps de prise de vue. Chaque demande fait l'objet d'un devis personnalisé, pour un dirigeant, une équipe ou un artisan dans son atelier."
+  - question: "Où se déroulent les séances photo ?"
+    reponse: "Sur place : dans votre entreprise, votre atelier, votre ferme ou votre institution. Je travaille en lumière naturelle ou avec un studio mobile installé dans vos locaux."
+  - question: "Quels usages pour les portraits professionnels ?"
+    reponse: "Votre site internet, LinkedIn, vos rapports annuels, vos communiqués de presse et vos supports institutionnels."
+  - question: "Réalisez-vous des portraits LinkedIn professionnels en Vendée ?"
+    reponse: "Oui, c'est l'une de mes missions les plus fréquentes, en Vendée et dans le Grand Ouest. Les fichiers sont livrés recadrés au format LinkedIn."
+  - question: "Sous quel délai les photos sont-elles livrées ?"
+    reponse: "En général sous 2 à 5 jours ouvrés, selon le volume. Une livraison plus rapide est possible pour la presse ou une communication urgente."
+contact:
+  titre: "Un portrait à faire ? Parlons-en."
+  texte: "Dites-moi qui, où et pour quel usage. Je vous réponds avec un devis."

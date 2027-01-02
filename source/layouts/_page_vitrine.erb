@@ -1,0 +1,107 @@
+<%# Gabarit commun à /portraits et /entreprise. Textes et photos : data/page_portraits.yml et data/page_entreprise.yml %>
+<% r = data.page_references %>
+<main class="pv">
+  <section class="pv-bloc pv-tete">
+    <h1><%= p.h1 %></h1>
+    <p class="pv-intro"><%= insecable p.intro %></p>
+    <p class="pv-actions">
+      <a href="/demande-de-contact" class="pv-btn">Demander un devis</a>
+      <a href="<%= p.portfolio %>" target="_blank" rel="noopener">Télécharger le portfolio (PDF)</a>
+    </p>
+  </section>
+
+  <section class="pv-bloc" aria-label="Photos">
+    <div class="pv-grille">
+      <% p.photos.each_with_index do |y, i| %>
+        <a href="<%= image_path(y.picture) %>" class="glightbox <%= 'pv-vertical' if y.vertical %>" data-gallery="galerie" data-title="<%= y.alt %>">
+          <%= picture_tag y.picture, alt: y.alt, sizes: "(max-width: 767px) 50vw, 380px", loading: (i < 2 ? nil : "lazy"), fetchpriority: (i == 0 ? "high" : nil) %>
+        </a>
+      <% end %>
+    </div>
+  </section>
+
+  <section class="pv-bloc pv-texte">
+    <h2><%= insecable p.texte.titre %></h2>
+    <div>
+      <% p.texte.paragraphes.each do |t| %>
+        <p><%= insecable t %></p>
+      <% end %>
+    </div>
+  </section>
+
+  <section class="pv-references" aria-label="Références">
+    <h2><%= r.clients_titre %></h2>
+    <ul class="pv-logos">
+      <% r.clients.each do |l| %>
+        <li><%= image_tag l.picture, alt: l.nom, width: l.largeur, height: l.hauteur, loading: "lazy" %></li>
+      <% end %>
+    </ul>
+    <h2><%= r.presse_titre %></h2>
+    <ul class="pv-logos">
+      <% r.presse.each do |l| %>
+        <li><%= image_tag l.picture, alt: l.nom, width: l.largeur, height: l.hauteur, loading: "lazy" %></li>
+      <% end %>
+    </ul>
+    <p><a href="/publications">Voir toutes les publications</a></p>
+  </section>
+
+  <% if p.equipe %>
+    <section class="pv-bloc pv-equipe">
+      <%= picture_tag p.equipe.picture, alt: p.equipe.alt, width: 1413, height: 2000, sizes: "(max-width: 767px) 100vw, 550px", loading: "lazy" %>
+      <div>
+        <h2><%= p.equipe.titre %></h2>
+        <p><%= insecable p.equipe.texte %></p>
+        <ul>
+          <% p.equipe.points.each do |t| %>
+            <li><%= t %></li>
+          <% end %>
+        </ul>
+        <p><a href="/demande-de-contact" class="pv-btn pv-btn-contour"><%= p.equipe.bouton %></a></p>
+      </div>
+    </section>
+  <% end %>
+
+  <% if p.reportages %>
+    <section class="pv-bloc pv-reportages">
+      <h2><%= p.reportages.titre %></h2>
+      <div class="pv-cartes">
+        <% p.reportages.liste.each do |c| %>
+          <a href="<%= c.url %>" class="pv-carte">
+            <%= picture_tag c.picture, alt: c.alt, width: 960, height: 640, sizes: "(max-width: 767px) 100vw, 380px", loading: "lazy" %>
+            <h3><%= c.titre %></h3>
+            <p><%= c.texte %></p>
+          </a>
+        <% end %>
+      </div>
+      <p class="pv-liens">À lire aussi&nbsp;:
+        <% p.reportages.liens.each_with_index do |l, i| %><%= ', ' if i > 0 %><a href="<%= l.url %>"><%= l.texte %></a><% end %>.</p>
+    </section>
+  <% end %>
+
+  <section class="pv-faq">
+    <div class="pv-bloc">
+      <h2>Questions fréquentes</h2>
+      <div>
+        <% p.faq.each_with_index do |q, i| %>
+          <details <%= 'open' if i == 0 %>>
+            <summary><%= insecable q.question %></summary>
+            <p><%= insecable q.reponse %></p>
+          </details>
+        <% end %>
+      </div>
+    </div>
+  </section>
+
+  <section class="pv-contact">
+    <div class="pv-bloc">
+      <div>
+        <h2><%= insecable p.contact.titre %></h2>
+        <p><%= insecable p.contact.texte %></p>
+      </div>
+      <p class="pv-actions">
+        <a href="/demande-de-contact" class="pv-btn">Demander un devis</a>
+        <span class="phone-protected" data-part1="06" data-part2="95" data-part3="51" data-part4="46" data-part5="79"></span>
+      </p>
+    </div>
+  </section>
+</main>

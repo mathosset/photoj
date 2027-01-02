@@ -1,0 +1,66 @@
+# Logos en une seule teinte, affichés sur /portraits et /entreprise (source/images/logos-mono/)
+# largeur et hauteur : taille d'affichage en pixels ; le fichier fait le double
+clients_titre: "Ils m'ont fait confiance"
+clients:
+  - picture: logos-mono/maif.png
+    nom: "MAIF"
+    largeur: 64
+    hauteur: 50
+  - picture: logos-mono/portnantes.png
+    nom: "Nantes Saint-Nazaire Port"
+    largeur: 86
+    hauteur: 50
+  - picture: logos-mono/unantes.png
+    nom: "Université de Nantes"
+    largeur: 91
+    hauteur: 50
+  - picture: logos-mono/virage.png
+    nom: "Virage Group"
+    largeur: 96
+    hauteur: 34
+  - picture: logos-mono/capacites.png
+    nom: "Capacités"
+    largeur: 128
+    hauteur: 23
+  - picture: logos-mono/apmsl.png
+    nom: "APMSL"
+    largeur: 68
+    hauteur: 50
+  - picture: logos-mono/tgo.png
+    nom: "Terminal du Grand Ouest"
+    largeur: 104
+    hauteur: 43
+  - picture: logos-mono/lesechospublishing.png
+    nom: "Les Echos Publishing"
+    largeur: 104
+    hauteur: 48
+presse_titre: "Portraits et reportages publiés dans"
+presse:
+  - picture: logos-mono/ft.png
+    nom: "Financial Times"
+    largeur: 124
+    hauteur: 34
+  - picture: logos-mono/figaro.png
+    nom: "Le Figaro"
+    largeur: 128
+    hauteur: 17
+  - picture: logos-mono/telerama.png
+    nom: "Télérama"
+    largeur: 104
+    hauteur: 30
+  - picture: logos-mono/lobs.png
+    nom: "L'Obs"
+    largeur: 96
+    hauteur: 25
+  - picture: logos-mono/lacroix.png
+    nom: "La Croix"
+    largeur: 108
+    hauteur: 20
+  - picture: logos-mono/pelerin.png
+    nom: "Le Pèlerin"
+    largeur: 116
+    hauteur: 27
+  - picture: logos-mono/moniteur.png
+    nom: "Le Moniteur"
+    largeur: 124
+    hauteur: 17

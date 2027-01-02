@@ -1,0 +1,88 @@
+# Page /entreprise : textes, photos, références et FAQ (gabarit : source/layouts/_page_vitrine.erb)
+h1: "Photographe d'entreprise en Vendée"
+intro: "Je photographie le travail là où il se fait : usines, chantiers, ateliers, bureaux, exploitations agricoles. Je réalise des reportages et des portraits pour les entreprises et les institutions, en Vendée, à Nantes et dans les Pays de la Loire."
+portfolio: /images/Portfolio-Mathieu_Thomasset.pdf
+photos: # "vertical: true" : la photo occupe deux cases en hauteur. Total à garder : 18 cases
+  - picture: GPM-port_13.jpg
+    alt: "Soudeur au travail sur le port de Nantes Saint-Nazaire"
+  - picture: AteliersPerrault_04.jpg
+    alt: "Charpentier traçant une pièce de bois à l'atelier, Ateliers Perrault"
+  - picture: GPM-port_16.jpg
+    alt: "Agent du port sous un crochet de levage, devant un cargo, port de Nantes Saint-Nazaire"
+    vertical: true
+  - picture: Maif_04.jpg
+    alt: "Conseiller au téléphone dans les bureaux de la MAIF à Niort"
+  - picture: GPM-port_03.jpg
+    alt: "Docker au milieu de sacs de vrac empilés, vu du dessus, port de Nantes Saint-Nazaire"
+  - picture: LaGouriniere_Remi_03.jpg
+    alt: "Rémi façonne ses pains au fournil, Les Fermes de la Gourinière, Vendée"
+  - picture: GPM-port_14.jpg
+    alt: "Deux agents du port échangent sur le quai, port de Nantes Saint-Nazaire"
+  - picture: Gouriniere_fermes_09.jpg
+    alt: "Maraîchers préparant des cagettes de légumes dans une ferme en Vendée"
+  - picture: capacites_05.jpg
+    alt: "Trois participantes au séminaire de Capacités, filiale de l'Université de Nantes"
+    vertical: true
+  - picture: graindesail_05.jpg
+    alt: "Chargement de cartons à bord du voilier cargo Grain de Sail, vu du dessus, Saint-Nazaire"
+  - picture: MAN-01.jpg
+    alt: "Technicien devant un moteur industriel bâché sur un quai de chargement"
+  - picture: GPM-port_05.jpg
+    alt: "Docker guidant un convoi exceptionnel le long d'un navire, port de Nantes Saint-Nazaire"
+  - picture: Gouriniere_fermes_12.jpg
+    alt: "Éleveuse auprès d'un veau limousin dans l'étable, Les Fermes de la Gourinière, Vendée"
+  - picture: GPM-port_20.jpg
+    alt: "Intervenants de dos sur scène face au public, événement du port de Nantes Saint-Nazaire"
+  - picture: AteliersPerrault_06.jpg
+    alt: "Mains d'un charpentier à l'ouvrage, Ateliers Perrault"
+  - picture: dragon_03.jpg
+    alt: "Transport du Dragon de Calais sur le port de Nantes Saint-Nazaire"
+texte:
+  titre: "Un reportage au rythme de votre activité"
+  paragraphes:
+    - "Basé à Montaigu-Vendée, je viens du photojournalisme. Sur place, j'observe, je m'adapte à votre production et aux consignes de sécurité, et je photographie les gestes, les lieux et les personnes."
+    - 'Vous recevez des images prêtes pour votre site, vos réseaux, un rapport d''activité ou un dossier de presse : reportage, <a href="/portraits">portraits des équipes</a>, événements, photos d''illustration.'
+    - 'Je travaille avec <a href="/photographe-industrie-pays-de-la-loire">l''industrie</a>, <a href="/photographe-artisan-vendee">les artisans</a>, <a href="/photographe-agriculture-vendee">le monde agricole</a>, les collectivités et les associations.'
+reportages:
+  titre: "Trois reportages à découvrir"
+  liste:
+    - titre: "Grain de Sail"
+      texte: "Le renouveau de la marine marchande à voile, à Saint-Nazaire."
+      url: /grain-de-sail
+      picture: graindesail_03.jpg
+      alt: "Chargement du voilier cargo Grain de Sail à quai, Saint-Nazaire"
+    - titre: "Ateliers Perrault"
+      texte: "Dans l'atelier de menuiserie, avec Jean-Louis Bidet."
+      url: /ateliers-perrault
+      picture: AteliersPerrault_09.jpg
+      alt: "Assemblage de pièces de charpente, Ateliers Perrault"
+    - titre: "Virage Group"
+      texte: "Reportage et portraits de salariés d'un éditeur de logiciels, à Nantes."
+      url: /viragegroup
+      picture: viragegroup_34.jpg
+      alt: "Salariée de Virage Group à son ordinateur, devant un micro, Nantes"
+  liens:
+    - texte: "photographe industriel en Vendée"
+      url: /photographe-industriel-vendee
+    - texte: "photographe corporate à Nantes"
+      url: /photographe-corporate-nantes
+    - texte: "préparer un reportage photo en entreprise"
+      url: /preparer-reportage-photo-entreprise-vendee
+    - texte: "un chantier XXL, le MIN de Nantes"
+      url: /un-chantier-xxl
+    - texte: "l'ouverture du nouveau MIN"
+      url: /nouveau-min-de-nantes
+faq:
+  - question: "Quels types de reportages photo réalisez-vous en entreprise ?"
+    reponse: "Des reportages en atelier, en usine, au bureau ou sur un chantier, et des événements : inauguration, séminaire, visite officielle. Je photographie aussi les métiers artisanaux et le monde agricole."
+  - question: "Comment préparer un reportage photo sur site ?"
+    reponse: "Nous définissons ensemble vos objectifs, les lieux, les horaires et les personnes à voir. Je respecte vos consignes de sécurité et je peux proposer un planning pour gêner le moins possible la production."
+  - question: "Réalisez-vous aussi des portraits corporate ?"
+    reponse: "Oui, des portraits de dirigeants et d'équipes, en lumière naturelle ou avec un studio mobile installé dans vos locaux."
+  - question: "Quels sont les livrables et les délais de livraison ?"
+    reponse: "Des fichiers en haute définition et pour le web, avec légendes et mots-clés si besoin. En général sous 2 à 5 jours ouvrés, plus vite en cas d'urgence."
+  - question: "Intervenez-vous uniquement en Vendée ?"
+    reponse: 'Non. J''interviens dans les Pays de la Loire et le Grand Ouest : Nantes, <a href="/photographe-la-roche-sur-yon">La Roche-sur-Yon</a>, Cholet, Saint-Nazaire. Les frais de déplacement sont calculés au plus juste.'
+contact:
+  titre: "Un reportage à prévoir ? Parlons-en."
+  texte: "Dites-moi quoi, où et pour quel usage. Je vous réponds avec un devis."

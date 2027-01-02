@@ -88,6 +88,11 @@ helpers do
     "#{base}/#{relatif}"
   end
 
+  # Espace insécable avant ? ! : ; pour éviter un signe seul en début de ligne
+  def insecable(texte)
+    texte.to_s.gsub(/ ([?!:;])/, '&nbsp;\1')
+  end
+
   def webp_image_path(source)
     webp_source = source.sub(/\.(jpe?g|png)$/i, '.webp')
     webp_file = File.join(app.root, 'source', 'images', webp_source)

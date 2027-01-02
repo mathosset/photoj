@@ -1,0 +1,10 @@
+<script type="application/ld+json">
+<%= JSON.generate(
+  "@context" => "https://schema.org",
+  "@type" => "FAQPage",
+  "mainEntity" => p.faq.map { |q|
+    { "@type" => "Question", "name" => q.question,
+      "acceptedAnswer" => { "@type" => "Answer", "text" => q.reponse.gsub(/<[^>]+>/, '') } }
+  }
+) %>
+</script>
