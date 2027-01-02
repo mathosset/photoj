@@ -46,11 +46,11 @@ texte:
 reportages:
   titre: "Trois reportages à découvrir"
   liste:
-    - titre: "Grain de Sail"
-      texte: "Le renouveau de la marine marchande à voile, à Saint-Nazaire."
-      url: /grain-de-sail
-      picture: graindesail_03.jpg
-      alt: "Chargement du voilier cargo Grain de Sail à quai, Saint-Nazaire"
+    - titre: "Port de Nantes Saint-Nazaire"
+      texte: "Navires, convois et équipes au travail, depuis 2018."
+      url: /port-nantes-saint-nazaire
+      picture: GPM-port_05.jpg
+      alt: "Homme guidant un convoi exceptionnel le long d'un navire, port de Nantes Saint-Nazaire"
     - titre: "Ateliers Perrault"
       texte: "Dans l'atelier de menuiserie, avec Jean-Louis Bidet."
       url: /ateliers-perrault

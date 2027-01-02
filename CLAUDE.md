@@ -55,11 +55,15 @@ Photos et textes se changent dans quatre fichiers de données, sans toucher au H
 | `data/page_portraits.yml` | Textes, photos et FAQ de `/portraits` |
 | `data/page_entreprise.yml` | Textes, photos, reportages et FAQ de `/entreprise` |
 | `data/page_references.yml` | Logos clients et presse, communs aux deux pages |
+| `data/page_port.yml` | Textes et photos de `/port-nantes-saint-nazaire`, même gabarit |
 
 - **Grille de photos** : toujours 18 cases au total, une photo `vertical: true` compte pour deux — sinon la grille a un trou
 - **Logos** : versions en une seule teinte dans `source/images/logos-mono/`, fichier au double de la taille d'affichage (`largeur` et `hauteur` dans le yml)
 - **FAQ** : le JSON-LD `FAQPage` est généré depuis le même yml (`_page_faq_jsonld.erb`), ne pas l'écrire à la main
 - `LaGouriniere_PAUL_10.jpg` montre Michel, malgré son nom : garder la légende « Michel »
+- **Blocs facultatifs du gabarit** : `fil`, `commande` (remplace les logos), `equipe`, `reportages`, `faq` ; `lien` remplace le lien PDF quand il n'y a pas de `portfolio`
+- **Créer un autre reportage** : un fichier `data/page_xxx.yml`, une page `.html.erb`, une ligne dans `source/sitemap.xml.erb`
+- La collaboration avec le port de Nantes Saint-Nazaire date de 2018 (pas 2017)
 
 ---
 

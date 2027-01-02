@@ -1,12 +1,19 @@
-<%# Gabarit commun à /portraits et /entreprise. Textes et photos : data/page_portraits.yml et data/page_entreprise.yml %>
+<%# Gabarit commun à /portraits, /entreprise et /port-nantes-saint-nazaire. Textes et photos : data/page_*.yml. Blocs facultatifs : fil, commande, equipe, reportages, faq %>
 <% r = data.page_references %>
 <main class="pv">
   <section class="pv-bloc pv-tete">
+    <% if p.fil %>
+      <p class="pv-fil"><a href="<%= p.fil.url %>"><%= p.fil.texte %></a> / Reportage</p>
+    <% end %>
     <h1><%= p.h1 %></h1>
     <p class="pv-intro"><%= insecable p.intro %></p>
     <p class="pv-actions">
       <a href="/demande-de-contact" class="pv-btn">Demander un devis</a>
-      <a href="<%= p.portfolio %>" target="_blank" rel="noopener">Télécharger le portfolio (PDF)</a>
+      <% if p.portfolio %>
+        <a href="<%= p.portfolio %>" target="_blank" rel="noopener">Télécharger le portfolio (PDF)</a>
+      <% else %>
+        <a href="<%= p.lien.url %>"><%= p.lien.texte %></a>
+      <% end %>
     </p>
   </section>
 
@@ -29,21 +36,34 @@
     </div>
   </section>
 
-  <section class="pv-references" aria-label="Références">
-    <h2><%= r.clients_titre %></h2>
-    <ul class="pv-logos">
-      <% r.clients.each do |l| %>
-        <li><%= image_tag l.picture, alt: l.nom, width: l.largeur, height: l.hauteur, loading: "lazy" %></li>
-      <% end %>
-    </ul>
-    <h2><%= r.presse_titre %></h2>
-    <ul class="pv-logos">
-      <% r.presse.each do |l| %>
-        <li><%= image_tag l.picture, alt: l.nom, width: l.largeur, height: l.hauteur, loading: "lazy" %></li>
-      <% end %>
-    </ul>
-    <p><a href="/publications">Voir toutes les publications</a></p>
-  </section>
+  <% if p.commande %>
+    <section class="pv-commande" aria-label="La commande">
+      <div class="pv-bloc">
+        <% p.commande.each do |c| %>
+          <div>
+            <h2><%= c.titre %></h2>
+            <p><%= c.texte %></p>
+          </div>
+        <% end %>
+      </div>
+    </section>
+  <% else %>
+    <section class="pv-references" aria-label="Références">
+      <h2><%= r.clients_titre %></h2>
+      <ul class="pv-logos">
+        <% r.clients.each do |l| %>
+          <li><%= image_tag l.picture, alt: l.nom, width: l.largeur, height: l.hauteur, loading: "lazy" %></li>
+        <% end %>
+      </ul>
+      <h2><%= r.presse_titre %></h2>
+      <ul class="pv-logos">
+        <% r.presse.each do |l| %>
+          <li><%= image_tag l.picture, alt: l.nom, width: l.largeur, height: l.hauteur, loading: "lazy" %></li>
+        <% end %>
+      </ul>
+      <p><a href="/publications">Voir toutes les publications</a></p>
+    </section>
+  <% end %>
 
   <% if p.equipe %>
     <section class="pv-bloc pv-equipe">
@@ -64,10 +84,10 @@
   <% if p.reportages %>
     <section class="pv-bloc pv-reportages">
       <h2><%= p.reportages.titre %></h2>
-      <div class="pv-cartes">
+      <div class="pv-cartes<%= ' pv-cartes-deux' if p.reportages.liste.length == 2 %>">
         <% p.reportages.liste.each do |c| %>
           <a href="<%= c.url %>" class="pv-carte">
-            <%= picture_tag c.picture, alt: c.alt, width: 960, height: 640, sizes: "(max-width: 767px) 100vw, 380px", loading: "lazy" %>
+            <%= picture_tag c.picture, alt: c.alt, width: 960, height: 640, sizes: "(max-width: 767px) 100vw, #{p.reportages.liste.length == 2 ? 580 : 380}px", loading: "lazy" %>
             <h3><%= c.titre %></h3>
             <p><%= c.texte %></p>
           </a>
@@ -78,19 +98,21 @@
     </section>
   <% end %>
 
-  <section class="pv-faq">
-    <div class="pv-bloc">
-      <h2>Questions fréquentes</h2>
-      <div>
-        <% p.faq.each_with_index do |q, i| %>
-          <details <%= 'open' if i == 0 %>>
-            <summary><%= insecable q.question %></summary>
-            <p><%= insecable q.reponse %></p>
-          </details>
-        <% end %>
+  <% if p.faq %>
+    <section class="pv-faq">
+      <div class="pv-bloc">
+        <h2>Questions fréquentes</h2>
+        <div>
+          <% p.faq.each_with_index do |q, i| %>
+            <details <%= 'open' if i == 0 %>>
+              <summary><%= insecable q.question %></summary>
+              <p><%= insecable q.reponse %></p>
+            </details>
+          <% end %>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  <% end %>
 
   <section class="pv-contact">
     <div class="pv-bloc">

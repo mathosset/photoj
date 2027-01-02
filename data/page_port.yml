@@ -1,0 +1,81 @@
+# Page /port-nantes-saint-nazaire (gabarit source/layouts/_page_vitrine.erb)
+fil:
+  texte: "Entreprises"
+  url: /entreprise
+h1: "Reportage au port de Nantes Saint-Nazaire"
+intro: "Des navires, des convois, des nacelles d'éoliennes, et les équipes qui les font bouger. Depuis 2018, je documente la vie de Nantes Saint-Nazaire Port en duo avec le photographe Franck Badaire."
+lien:
+  texte: "Voir tous les reportages en entreprise"
+  url: /entreprise
+photos: # "vertical: true" : la photo occupe deux cases en hauteur. Total à garder : 18 cases
+  - picture: GPM-port_05.jpg
+    alt: "Homme guidant un convoi exceptionnel le long d'un navire, port de Nantes Saint-Nazaire"
+  - picture: GPM-port_03.jpg
+    alt: "Docker au milieu de sacs de vrac empilés, vu du dessus"
+  - picture: GPM-port_16.jpg
+    alt: "Agent du port sous un crochet de levage, devant un cargo"
+    vertical: true
+  - picture: GPM-port_09.jpg
+    alt: "Sous-station électrique pour l'éolien en mer, sur le quai à Saint-Nazaire"
+  - picture: dragon_01.jpg
+    alt: "Le Dragon de Calais, de la Compagnie La Machine, sur le quai avant son chargement"
+  - picture: GPM-port_12.jpg
+    alt: "Homme à la barre d'un bateau de service sur l'estuaire de la Loire"
+  - picture: GPM-port_21.jpg
+    alt: "Trois dockers mettent en place une élingue avant un levage"
+  - picture: GPM-port_17.jpg
+    alt: "Ponton en chantier sur la Loire, devant le pont de Saint-Nazaire"
+  - picture: GPM-port_13.jpg
+    alt: "Soudeur au travail sur le port de Nantes Saint-Nazaire"
+  - picture: GPM-port_02.jpg
+    alt: "Mains gantées accrochant un sac de vrac à un crochet de levage"
+  - picture: GPM-port_22.jpg
+    alt: "Ouvrier guidant d'un geste la pose de l'enrobé le long des voies ferrées du port"
+  - picture: graindesail_03.jpg
+    alt: "Le voilier cargo Grain de Sail à quai à Saint-Nazaire, devant un paquebot"
+  - picture: GPM-port_11.jpg
+    alt: "Équipe sur le quai près d'une nacelle d'éolienne, avant son chargement à bord d'un navire"
+  - picture: GPM-port_23.jpg
+    alt: "Homme lisant à la lumière d'une fenêtre un article sur le port de Nantes Saint-Nazaire"
+  - picture: GPM-port_24.jpg
+    alt: "Les équipes de Nantes Saint-Nazaire Port et du groupe Giboire en discussion autour d'un accord"
+  - picture: GPM-port_25.jpg
+    alt: "Mains d'habitants autour d'une carte, atelier de concertation du projet Éole"
+  - picture: GPM-port_20.jpg
+    alt: "Intervenants de dos face au public, réunion publique du projet Éole à Saint-Nazaire"
+texte:
+  titre: "Au port, personne ne travaille seul"
+  paragraphes:
+    - "Un homme guide un convoi dont on ne voit pas le bout. Un autre disparaît au milieu des sacs. Plus loin, une sous-station électrique haute comme un immeuble attend son départ en mer. Au port, on se sent vite petit."
+    - "Ce que je photographie surtout, c'est l'équipe. Trois dockers poussent une élingue, un soudeur répare un ponton, un ouvrier guide l'enrobé d'un geste de la main. Tout est trop lourd pour une seule personne."
+    - "Le port se construit aussi loin des quais : deux équipes réunies autour d'un accord, des habitants penchés sur une carte, une salle qui pose ses questions sur le projet Éole."
+commande:
+  - titre: "Le client"
+    texte: "Nantes Saint-Nazaire Port"
+  - titre: "La demande"
+    texte: "Montrer l'activité du port, ses métiers et ses projets"
+  - titre: "Les images"
+    texte: "Magazine du port, rapport annuel, site internet et réseaux sociaux"
+reportages:
+  titre: "D'autres reportages"
+  liste:
+    - titre: "Les Fermes de la Gourinière"
+      texte: "Éleveurs, maraîchers et boulanger d'un même village, en Vendée."
+      url: /photographe-agriculture-vendee
+      picture: Gouriniere_fermes_02.jpg
+      alt: "Éleveur de dos face à ses cochons, Les Fermes de la Gourinière, Vendée"
+    - titre: "Virage Group"
+      texte: "90 portraits de salariés et une photothèque, à Nantes."
+      url: /viragegroup
+      picture: viragegroup_34.jpg
+      alt: "Salariée de Virage Group à son ordinateur, devant un micro, Nantes"
+  liens:
+    - texte: "photographe industriel en Pays de la Loire"
+      url: /photographe-industrie-pays-de-la-loire
+    - texte: "le voilier cargo Grain de Sail"
+      url: /grain-de-sail
+    - texte: "le Dragon de Calais"
+      url: /dragon-des-mers
+contact:
+  titre: "Un site à montrer ? Parlons-en."
+  texte: "Dites-moi quoi, où et pour quel usage. Je vous réponds avec un devis."
