@@ -1,10 +1,11 @@
+# largeur et hauteur : taille d'affichage en pixels ; le fichier fait le double
 titres:
-  - Financial Times
-  - Le Monde
-  - Le Figaro
-  - Libération
-  - Télérama
-  - Le Nouvel Obs
-  - La Croix
-  - Les Echos
+  - { picture: logos-mono/ft.png, nom: "Financial Times", largeur: 124, hauteur: 34 }
+  - { picture: logos-mono/lemonde.png, nom: "Le Monde", largeur: 120, hauteur: 26 }
+  - { picture: logos-mono/figaro.png, nom: "Le Figaro", largeur: 128, hauteur: 17 }
+  - { picture: logos-mono/liberation.png, nom: "Libération", largeur: 112, hauteur: 41 }
+  - { picture: logos-mono/telerama.png, nom: "Télérama", largeur: 104, hauteur: 30 }
+  - { picture: logos-mono/lobs.png, nom: "L'Obs", largeur: 96, hauteur: 25 }
+  - { picture: logos-mono/lacroix.png, nom: "La Croix", largeur: 108, hauteur: 20 }
+  - { picture: logos-mono/lesechos.png, nom: "Les Echos", largeur: 128, hauteur: 28 }
 diffusion: "Studio Hans Lucas, AFP, Reuters"

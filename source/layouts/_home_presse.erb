@@ -3,7 +3,7 @@
     <p class="home-presse-intro">Publié dans</p>
     <ul class="home-presse-titres">
       <% data.home_presse.titres.each do |t| %>
-        <li><%= t %></li>
+        <li><%= image_tag t.picture, alt: t.nom, width: t.largeur, height: t.hauteur %></li>
       <% end %>
     </ul>
     <p class="home-presse-diffusion">Diffusion : <%= data.home_presse.diffusion %></p>

@@ -35,7 +35,7 @@ Photos et textes se changent dans quatre fichiers de données, sans toucher au H
 | Fichier | Contenu |
 |---|---|
 | `data/home_hero.yml` | Accroche, H1 (un seul sur la page) et photos d'ouverture. `width` et `height` = taille réelle de l'original ; `position` (facultatif) règle le recadrage, surtout sur téléphone |
-| `data/home_presse.yml` | Titres de presse du bandeau et ligne de diffusion |
+| `data/home_presse.yml` | Logos de presse du bandeau (fichiers dans `source/images/logos-mono/`, au double de la taille d'affichage ; `largeur` et `hauteur` = taille affichée) et ligne de diffusion |
 | `data/home_portfolio.yml` | Les trois onglets : titre, lien, bouton et 9 images chacun. `images` est recadré en 3:2, `pages` (presse) ne l'est jamais |
 | `data/home_tirage.yml` | Section tirages : photo, texte et bouton |
 
