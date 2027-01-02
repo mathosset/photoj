@@ -26,10 +26,10 @@ clients:
     nom: "APMSL"
     largeur: 68
     hauteur: 50
-  - picture: logos-mono/tgo.png
-    nom: "Terminal du Grand Ouest"
-    largeur: 104
-    hauteur: 43
+  - picture: logos-mono/gouriniere.png
+    nom: "Les Fermes de la Gourinière"
+    largeur: 120
+    hauteur: 46
   - picture: logos-mono/lesechospublishing.png
     nom: "Les Echos Publishing"
     largeur: 104
