@@ -24,6 +24,7 @@ Instructions et contexte pour les sessions de travail sur ce projet.
 - **Détection articles blog** : `current_page.data.date` — présent uniquement dans les articles de blog, jamais dans les pages statiques
 - **Lambda ERB** : dans les templates ERB, utiliser `_mtime = ->(path) { ... }` et non `def _mtime` (les méthodes `def` ne fonctionnent pas dans le contexte ERB de Middleman)
 - **Données avec tirets** : les fichiers data avec tirets (`artisan-vendee.yml`) ne sont pas accessibles via `data.artisan_vendee` — toujours nommer les fichiers data avec des **underscores** (`artisan_vendee.yml`)
+- **Ponctuation des textes du site** : pas de virgule devant "et", "ou", "ni", sauf pour fermer une incise (« 90 portraits, sérieux puis décalés, et une photothèque ») ou si la conjonction est répétée plus de deux fois.
 - **Espaces insécables** : certains fichiers source contiennent des `\u00a0` (non-breaking spaces) hérités — si un Edit échoue sur une correspondance, réécrire le fichier entier avec Write
 
 ---

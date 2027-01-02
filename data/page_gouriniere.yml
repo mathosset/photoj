@@ -46,7 +46,7 @@ photos: # "vertical: true" : la photo occupe deux cases en hauteur. Total à gar
 texte:
   titre: "Quatre fermes, un même magasin"
   paragraphes:
-    - "Paul élève ses cochons sur la paille. Michel travaille à l'atelier de transformation. Isabelle et Rémi ont des vaches limousines, et Rémi fait aussi le pain, avec ses propres céréales. Frédéric et son équipe élèvent les volailles."
+    - "Paul élève ses cochons sur la paille. Michel travaille à l'atelier de transformation. Isabelle et Rémi ont des vaches limousines. Rémi fait aussi le pain avec ses propres céréales. Frédéric et son équipe élèvent les volailles."
     - "Au maraîchage, j'ai suivi Alexis et Jérémie le temps d'une récolte : un chou taillé au couteau, des cageots qu'on charge au bord du champ. Ce sont ces gestes-là que je cherche."
     - "J'ai photographié chacun là où il travaille : au champ, à l'étable, au fournil. Puis au magasin, où tout se retrouve. Ces images mettent un visage et un prénom sur ce qu'on achète."
 commande:

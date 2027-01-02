@@ -40,7 +40,7 @@ photos: # "vertical: true" : la photo occupe deux cases en hauteur. Total à gar
 texte:
   titre: "Un reportage au rythme de votre activité"
   paragraphes:
-    - "Basé à Montaigu-Vendée, je viens du photojournalisme. Sur place, j'observe, je m'adapte à votre production et aux consignes de sécurité, et je photographie les gestes, les lieux et les personnes."
+    - "Basé à Montaigu-Vendée, je viens du photojournalisme. Sur place, j'observe et je m'adapte à votre production comme aux consignes de sécurité. Je photographie les gestes, les lieux et les personnes."
     - 'Vous recevez des images prêtes pour votre site, vos réseaux, un rapport d''activité ou un dossier de presse : reportage, <a href="/portraits">portraits des équipes</a>, événements, photos d''illustration.'
     - 'Je travaille avec <a href="/photographe-industrie-pays-de-la-loire">l''industrie</a>, <a href="/photographe-artisan-vendee">les artisans</a>, <a href="/photographe-agriculture-vendee">le monde agricole</a>, les collectivités et les associations.'
 reportages:
@@ -76,7 +76,7 @@ reportages:
       url: /ateliers-perrault
 faq:
   - question: "Quels types de reportages photo réalisez-vous en entreprise ?"
-    reponse: "Des reportages en atelier, en usine, au bureau ou sur un chantier, et des événements : inauguration, séminaire, visite officielle. Je photographie aussi les métiers artisanaux et le monde agricole."
+    reponse: "Des reportages en atelier, en usine, au bureau ou sur un chantier. Je couvre aussi vos événements : inauguration, séminaire, visite officielle. Je photographie également les métiers artisanaux et le monde agricole."
   - question: "Comment préparer un reportage photo sur site ?"
     reponse: "Nous définissons ensemble vos objectifs, les lieux, les horaires et les personnes à voir. Je respecte vos consignes de sécurité et je peux proposer un planning pour gêner le moins possible la production."
   - question: "Réalisez-vous aussi des portraits corporate ?"

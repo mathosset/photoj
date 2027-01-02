@@ -36,11 +36,11 @@ photos: # total à garder : 6 cases
   - picture: virage-phototheque_01.jpg
     alt: "Deux salariés au clavier de chaque côté d'un micro, vus du dessus"
 texte:
-  titre: "Le sérieux, et tout le reste"
+  titre: "Le sérieux et tout le reste"
   paragraphes:
     - "Un portrait d'entreprise, c'est souvent une chemise, un fond gris et un sourire poli. Il en faut un, pour LinkedIn et pour la page équipe. Mais il ne dit pas tout de la personne."
-    - "Avec les triptyques, on ajoute ce que chacun aime : un livre, un ballon de rugby, une barre de kitesurf. On commence par la pose classique, puis on se lâche. Trois images côte à côte, et on a déjà envie de faire connaissance."
-    - "La photothèque complète le tout : une réunion, des post-it, un webinaire. L'entreprise a ainsi ses propres images, et pas celles d'une banque d'images que l'on retrouve partout."
+    - "Avec les triptyques, on ajoute ce que chacun aime : un livre, un ballon de rugby, une barre de kitesurf. On commence par la pose classique, puis on se lâche. Trois images côte à côte et on a déjà envie de faire connaissance."
+    - "La photothèque complète le tout : une réunion, des post-it, un webinaire. L'entreprise a ainsi ses propres images et non celles d'une banque d'images que l'on retrouve partout."
 commande:
   - titre: "Le client"
     texte: "Virage Group, éditeur de logiciels à Nantes"
