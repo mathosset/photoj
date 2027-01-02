@@ -13,7 +13,8 @@
     <% _is_homepage     = current_page.data.preferred_url == 'https://www.mathieuthomasset.fr' %>
     <% _is_blog_article = !current_page.data.date.nil? %>
     <% _og_vignette = _is_blog_article && !current_page.data.thumbnail.to_s.empty? %>
-    <% _og_image = image_url_absolue(_og_vignette ? current_page.data.thumbnail : 'partage.jpg') %>
+    <% _og_image = image_url_absolue(_og_vignette ? current_page.data.thumbnail : (current_page.data.partage || 'partage.jpg')) %>
+    <% _og_alt = current_page.data.partage_alt || 'Soudeur au travail sur le port de Nantes Saint-Nazaire' %>
     <% _og_url = canonical_url %>
 
     <!-- Twitter Card data -->
@@ -32,7 +33,7 @@
     <% unless _og_vignette %>
     <meta property="og:image:width" content="1200"/>
     <meta property="og:image:height" content="630"/>
-    <meta property="og:image:alt" content="Soudeur au travail sur le port de Nantes Saint-Nazaire"/>
+    <meta property="og:image:alt" content="<%= _og_alt %>"/>
     <% end %>
     <meta property="og:description" content="<%= page_description %>"/>
     <meta property="og:site_name" content="<%= data.site.title %>"/>

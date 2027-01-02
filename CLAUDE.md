@@ -66,6 +66,7 @@ Photos et textes se changent dans quatre fichiers de données, sans toucher au H
 - **Créer un autre reportage** : un fichier `data/page_xxx.yml`, une page `.html.erb`, une ligne dans `source/sitemap.xml.erb`
 - La collaboration avec le port de Nantes Saint-Nazaire date de 2018 (pas 2017)
 - Gourinière : commande groupée des quatre fermes. Yannick a quitté les fermes : ne pas le remettre sur cette page.
+- **Image de partage** : `partage` et `partage_alt` dans l'en-tête de la page, image de 1200 x 630 px dans `source/images/`. Sans ces lignes, `partage.jpg` est utilisée.
 
 ---
 
