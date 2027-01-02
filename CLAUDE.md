@@ -57,12 +57,14 @@ Photos et textes se changent dans quatre fichiers de données, sans toucher au H
 | `data/page_references.yml` | Logos clients et presse, communs aux deux pages |
 | `data/page_port.yml` | Textes et photos de `/port-nantes-saint-nazaire`, même gabarit |
 | `data/page_gouriniere.yml` | Textes et photos de `/fermes-de-la-gouriniere`, même gabarit |
+| `data/page_virage.yml` | Textes, triptyques et photos de `/viragegroup`, même gabarit |
 
 - **Grille de photos** : toujours 18 cases au total, une photo `vertical: true` compte pour deux — sinon la grille a un trou
+- Triptyques : garder un nombre pair. Sur la page Virage, la grille de photos compte 6 cases et non 18.
 - **Logos** : versions en une seule teinte dans `source/images/logos-mono/`, fichier au double de la taille d'affichage (`largeur` et `hauteur` dans le yml)
 - **FAQ** : le JSON-LD `FAQPage` est généré depuis le même yml (`_page_faq_jsonld.erb`), ne pas l'écrire à la main
 - `LaGouriniere_PAUL_10.jpg` montre Michel, malgré son nom : garder la légende « Michel »
-- **Blocs facultatifs du gabarit** : `fil`, `commande` (remplace les logos), `equipe`, `reportages`, `faq` ; `lien` remplace le lien PDF quand il n'y a pas de `portfolio`
+- **Blocs facultatifs du gabarit** : `fil`, `triptyques` (avec `triptyques_titre`), `photos_titre`, `commande` (remplace les logos), `equipe`, `reportages`, `faq` ; `lien` remplace le lien PDF quand il n'y a pas de `portfolio`
 - **Créer un autre reportage** : un fichier `data/page_xxx.yml`, une page `.html.erb`, une ligne dans `source/sitemap.xml.erb`
 - La collaboration avec le port de Nantes Saint-Nazaire date de 2018 (pas 2017)
 - Gourinière : commande groupée des quatre fermes. Yannick a quitté les fermes : ne pas le remettre sur cette page.

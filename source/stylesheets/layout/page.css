@@ -89,3 +89,14 @@
   .pv-commande { padding: 48px 0; }
   .pv-commande .pv-bloc, .pv-cartes-deux { grid-template-columns: minmax(0, 1fr); gap: 22px; }
 }
+
+/* Portraits en triptyque (page_virage.yml) */
+.pv-triptyques { padding-bottom: 56px; }
+.pv-triptyques > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.pv-triptyques a { display: block; }
+.pv-triptyques img { display: block; width: 100%; height: auto; }
+.pv .pv-triptyques h2, .pv .pv-photos-titre { margin-bottom: 22px; }
+@media (max-width: 767px) {
+  .pv-triptyques { padding-bottom: 40px; }
+  .pv-triptyques > div { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+}

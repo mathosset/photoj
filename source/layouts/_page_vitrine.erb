@@ -1,4 +1,4 @@
-<%# Gabarit commun à /portraits, /entreprise et /port-nantes-saint-nazaire. Textes et photos : data/page_*.yml. Blocs facultatifs : fil, commande, equipe, reportages, faq %>
+<%# Gabarit commun à /portraits, /entreprise et /port-nantes-saint-nazaire. Textes et photos : data/page_*.yml. Blocs facultatifs : fil, triptyques, photos_titre, commande, equipe, reportages, faq %>
 <% r = data.page_references %>
 <main class="pv">
   <section class="pv-bloc pv-tete">
@@ -17,7 +17,23 @@
     </p>
   </section>
 
+  <% if p.triptyques %>
+    <section class="pv-bloc pv-triptyques">
+      <h2><%= p.triptyques_titre %></h2>
+      <div>
+        <% p.triptyques.each_with_index do |y, i| %>
+          <a href="<%= image_path(y.picture) %>" class="glightbox" data-gallery="galerie" data-title="<%= y.alt %>">
+            <%= picture_tag y.picture, alt: y.alt, width: 960, height: 470, sizes: "(max-width: 767px) 100vw, 580px", loading: (i < 2 ? nil : "lazy"), fetchpriority: (i == 0 ? "high" : nil) %>
+          </a>
+        <% end %>
+      </div>
+    </section>
+  <% end %>
+
   <section class="pv-bloc" aria-label="Photos">
+    <% if p.photos_titre %>
+      <h2 class="pv-photos-titre"><%= p.photos_titre %></h2>
+    <% end %>
     <div class="pv-grille">
       <% p.photos.each_with_index do |y, i| %>
         <a href="<%= image_path(y.picture) %>" class="glightbox <%= 'pv-vertical' if y.vertical %>" data-gallery="galerie" data-title="<%= y.alt %>">

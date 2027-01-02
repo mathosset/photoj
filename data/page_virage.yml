@@ -1,0 +1,73 @@
+# Page /viragegroup (gabarit source/layouts/_page_vitrine.erb)
+fil:
+  texte: "Entreprises"
+  url: /entreprise
+h1: "Portraits d'équipe et photothèque à Nantes : Virage Group"
+intro: "D'abord le portrait sérieux. Puis un ballon de rugby, un livre ou un masque de Dark Vador. Pour Virage Group, éditeur de logiciels à Nantes, j'ai réalisé 90 portraits de salariés et une photothèque."
+lien:
+  texte: "Voir tous les reportages en entreprise"
+  url: /entreprise
+triptyques_titre: "Les portraits, en trois temps"
+triptyques: # images larges (deux par ligne sur ordinateur) : garder un nombre pair
+  - picture: virage-trio_01.jpg
+    alt: "Portrait en triptyque d'une salariée : pose classique, lunettes noires, puis signe rock"
+  - picture: virage-trio_02.jpg
+    alt: "Portrait en triptyque d'un salarié : bras croisés, éclat de rire, puis masque de Dark Vador"
+  - picture: virage-trio_03.jpg
+    alt: "Portrait en triptyque d'un salarié, qui finit avec sa barre de kitesurf"
+  - picture: virage-trio_04.jpg
+    alt: "Portrait en triptyque d'un salarié avec son ballon de rugby"
+  - picture: virage-trio_05.jpg
+    alt: "Portrait en triptyque d'un salarié qui ouvre son livre"
+  - picture: virage-trio_06.jpg
+    alt: "Portrait en triptyque d'un salarié en costume, qui finit avec des lunettes bleues géantes"
+photos_titre: "La photothèque"
+photos: # total à garder : 6 cases
+  - picture: viragegroup_34.jpg
+    alt: "Salariée de Virage Group à son ordinateur, devant un micro, pendant un webinaire"
+  - picture: virage-phototheque_02.jpg
+    alt: "Quatre salariés prennent des notes autour d'une table de réunion"
+  - picture: virage-phototheque_03.jpg
+    alt: "Deux salariés discutent devant un mur de post-it"
+  - picture: virage-phototheque_04.jpg
+    alt: "Salariée tenant un minuteur de réunion"
+  - picture: viragegroup_37.jpg
+    alt: "Homme en costume allumant la mèche d'un faux bâton de dynamite"
+  - picture: virage-phototheque_01.jpg
+    alt: "Deux salariés au clavier de chaque côté d'un micro, vus du dessus"
+texte:
+  titre: "Le sérieux, et tout le reste"
+  paragraphes:
+    - "Un portrait d'entreprise, c'est souvent une chemise, un fond gris et un sourire poli. Il en faut un, pour LinkedIn et pour la page équipe. Mais il ne dit pas tout de la personne."
+    - "Avec les triptyques, on ajoute ce que chacun aime : un livre, un ballon de rugby, une barre de kitesurf. On commence par la pose classique, puis on se lâche. Trois images côte à côte, et on a déjà envie de faire connaissance."
+    - "La photothèque complète le tout : une réunion, des post-it, un webinaire. L'entreprise a ainsi ses propres images, et pas celles d'une banque d'images que l'on retrouve partout."
+commande:
+  - titre: "Le client"
+    texte: "Virage Group, éditeur de logiciels à Nantes"
+  - titre: "La demande"
+    texte: "Des portraits individuels et une photothèque"
+  - titre: "Les images"
+    texte: "Site internet, LinkedIn et réseaux sociaux"
+reportages:
+  titre: "D'autres reportages"
+  liste:
+    - titre: "Port de Nantes Saint-Nazaire"
+      texte: "Navires, convois et équipes au travail, depuis 2018."
+      url: /port-nantes-saint-nazaire
+      picture: GPM-port_05.jpg
+      alt: "Homme guidant un convoi exceptionnel le long d'un navire, port de Nantes Saint-Nazaire"
+    - titre: "Les Fermes de la Gourinière"
+      texte: "Éleveurs, maraîchers et boulanger d'un même village, en Vendée."
+      url: /fermes-de-la-gouriniere
+      picture: Gouriniere_fermes_02.jpg
+      alt: "Éleveur de dos face à ses cochons, Les Fermes de la Gourinière, Vendée"
+  liens:
+    - texte: "photographe corporate à Nantes"
+      url: /photographe-corporate-nantes
+    - texte: "un portrait professionnel pour LinkedIn"
+      url: /portrait-linkedin-professionnel-vendee
+    - texte: "mes portraits"
+      url: /portraits
+contact:
+  titre: "Une équipe à photographier ? Parlons-en."
+  texte: "Dites-moi combien vous êtes, où et pour quel usage. Je vous réponds avec un devis."

@@ -1,41 +1,9 @@
 ---
-title: "Reportage photo entreprise – Groupe Virage Nantes"
-description: "Reportage corporate et portraits de salariés pour l’éditeur de logiciels Groupe Virage à Nantes – par Mathieu Thomasset, photographe professionnel en Vendée et Grand Ouest."
+title: "Portraits d'équipe et photothèque d'entreprise à Nantes – Virage Group"
+description: "90 portraits de salariés, sérieux puis décalés, et une photothèque pour l'éditeur de logiciels Virage Group à Nantes, par le photographe Mathieu Thomasset."
 preferred_url: "https://www.mathieuthomasset.fr/viragegroup"
+partage: partage-virage.jpg
+partage_alt: "Portrait en triptyque d'une salariée de Virage Group : pose classique, lunettes noires, puis signe rock"
 ---
 
-<div class="big-spacer"></div>
-
-<div class="container-fluid">
-  <div class="row">
-    <div class="spacer"></div>
-    <div class="col-xs-12 col-sm-3 col-md-offset-1">
-<!--       <h1 id="upper">Virage Group</h1>
-      </br> -->
-      <%= picture_tag "logo-virage.jpg", width: "50%", loading: "lazy" %><%= picture_tag "logo-swpl.jpg", width: "50%", loading: "lazy" %>
-      <p>Client : <span id="uk">Virage Group</span></br></br>
-      Editeur de logiciel nantais spécialisé dans la gestion de projets et la performance </br></br>
-      Réalisation de 90 portraits de salariés en studio mobile et création d'une photothèque d'illustration.</p>
-      <div class="spacer"></div>
-    </div>
-    <div class="spacer"></div>
-    <div class="col-xs-12 col-sm-8">
-          <section id="grid">
-      <% data.viragegroup.each do |y| %>
-        <div class="col-xs-12 col-sm-6 col-lg-12">
-          <a href="images/<%= y.picture %>" class="swipebox" title="<%= y.caption %>">
-            <% if y.vertical == "yes" %>
-              <%= picture_tag y.picture, width: 640, height: 960, class: "center-block", style: "width:100%;height:auto", loading: "lazy" %>
-            <% else %>
-              <%= picture_tag y.picture, width: 960, height: 640, style: "width:100%;height:auto", loading: "lazy" %>
-            <% end %>
-          </a>
-          <p><%= y.caption %></p>
-        </div>
-      <% end %>
-    </section>
-    </div>  
-
-  </div>
-</div>
-<div class="spacer"></div>
+<%= partial 'layouts/page_vitrine', locals: { p: data.page_virage } %>
