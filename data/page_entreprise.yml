@@ -51,11 +51,11 @@ reportages:
       url: /port-nantes-saint-nazaire
       picture: GPM-port_05.jpg
       alt: "Homme guidant un convoi exceptionnel le long d'un navire, port de Nantes Saint-Nazaire"
-    - titre: "Ateliers Perrault"
-      texte: "Dans l'atelier de menuiserie, avec Jean-Louis Bidet."
-      url: /ateliers-perrault
-      picture: AteliersPerrault_09.jpg
-      alt: "Assemblage de pièces de charpente, Ateliers Perrault"
+    - titre: "Les Fermes de la Gourinière"
+      texte: "Éleveurs, maraîchers et boulanger d'un même village, en Vendée."
+      url: /fermes-de-la-gouriniere
+      picture: Gouriniere_fermes_02.jpg
+      alt: "Éleveur de dos face à ses cochons, Les Fermes de la Gourinière, Vendée"
     - titre: "Virage Group"
       texte: "Reportage et portraits de salariés d'un éditeur de logiciels, à Nantes."
       url: /viragegroup
@@ -72,6 +72,8 @@ reportages:
       url: /un-chantier-xxl
     - texte: "l'ouverture du nouveau MIN"
       url: /nouveau-min-de-nantes
+    - texte: "les Ateliers Perrault, menuiserie et charpente"
+      url: /ateliers-perrault
 faq:
   - question: "Quels types de reportages photo réalisez-vous en entreprise ?"
     reponse: "Des reportages en atelier, en usine, au bureau ou sur un chantier, et des événements : inauguration, séminaire, visite officielle. Je photographie aussi les métiers artisanaux et le monde agricole."

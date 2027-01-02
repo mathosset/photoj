@@ -1,0 +1,81 @@
+# Page /fermes-de-la-gouriniere (gabarit source/layouts/_page_vitrine.erb)
+fil:
+  texte: "Entreprises"
+  url: /entreprise
+h1: "Reportage aux Fermes de la Gourinière, en Vendée"
+intro: "Des cochons, des vaches, des volailles, des légumes et du pain. À Treize-Septiers, quatre fermes partagent le même village et le même magasin. De 2021 à 2024, j'ai photographié celles et ceux qui les font vivre."
+lien:
+  texte: "Voir tous les reportages en entreprise"
+  url: /entreprise
+photos: # "vertical: true" : la photo occupe deux cases en hauteur. Total à garder : 18 cases
+  - picture: Gouriniere_fermes_02.jpg
+    alt: "Paul, de dos, face à ses cochons élevés sur paille, Les Fermes de la Gourinière, Vendée"
+  - picture: Gouriniere_fermes_14.jpg
+    alt: "Isabelle assise dans l'herbe, face à ses vaches limousines"
+  - picture: Gouriniere_fermes_17.jpg
+    alt: "Portrait de Rémi, éleveur et boulanger, devant le four de son fournil"
+    vertical: true
+  - picture: Gouriniere_fermes_15.jpg
+    alt: "Alexis et Jérémie, maraîchers bio, chargent des cageots de légumes au bord du champ"
+  - picture: Gouriniere_fermes_12.jpg
+    alt: "Isabelle auprès d'un veau limousin et de sa mère, dans l'étable"
+  - picture: LaGouriniere_PAUL_10.jpg
+    alt: "Portrait de Michel à l'atelier de transformation de la ferme"
+  - picture: Gouriniere_fermes_09.jpg
+    alt: "Cageots de légumes de saison préparés par les maraîchers"
+  - picture: Gouriniere_fermes_03.jpg
+    alt: "Cochons côte à côte derrière une barrière en bois"
+  - picture: Gouriniere_fermes_16.jpg
+    alt: "Mains de Rémi coupant et portant la pâte à pain"
+  - picture: Gouriniere_fermes_10.jpg
+    alt: "Isabelle et Rémi, de dos, face à leurs vaches limousines"
+  - picture: Gouriniere_fermes_18.jpg
+    alt: "Maraîcher taillant un chou au couteau pendant la récolte"
+  - picture: Gouriniere_fermes_19.jpg
+    alt: "Paul pose la main sur un de ses cochons, par-dessus la barrière"
+  - picture: LaGouriniere_Remi_03.jpg
+    alt: "Rémi façonne ses pains au fournil, dans la lumière de la fenêtre"
+  - picture: Gouriniere_fermes_13.jpg
+    alt: "Tracteur et cageots de légumes devant les serres des maraîchers"
+  - picture: Gouriniere_fermes_11.jpg
+    alt: "Frédéric Rossignol et l'équipe des Volailles de la Gourinière, avec leurs ânes et leur chien"
+  - picture: Gouriniere_fermes_20.jpg
+    alt: "Cliente au magasin des Fermes de la Gourinière, à Treize-Septiers"
+  - picture: Gouriniere_fermes_21.jpg
+    alt: "Les producteurs des Fermes de la Gourinière réunis au village"
+texte:
+  titre: "Quatre fermes, un même magasin"
+  paragraphes:
+    - "Paul élève ses cochons sur la paille. Michel travaille à l'atelier de transformation. Isabelle et Rémi ont des vaches limousines, et Rémi fait aussi le pain, avec ses propres céréales. Frédéric et son équipe élèvent les volailles."
+    - "Au maraîchage, j'ai suivi Alexis et Jérémie le temps d'une récolte : un chou taillé au couteau, des cageots qu'on charge au bord du champ. Ce sont ces gestes-là que je cherche."
+    - "J'ai photographié chacun là où il travaille : au champ, à l'étable, au fournil. Puis au magasin, où tout se retrouve. Ces images mettent un visage et un prénom sur ce qu'on achète."
+commande:
+  - titre: "Le client"
+    texte: "Les quatre fermes de la Gourinière, réunies pour une commande groupée"
+  - titre: "La demande"
+    texte: "Montrer les producteurs, leur métier et leur magasin"
+  - titre: "Les images"
+    texte: "Site internet des fermes, réseaux sociaux et presse"
+reportages:
+  titre: "D'autres reportages"
+  liste:
+    - titre: "Port de Nantes Saint-Nazaire"
+      texte: "Navires, convois et équipes au travail, depuis 2018."
+      url: /port-nantes-saint-nazaire
+      picture: GPM-port_05.jpg
+      alt: "Homme guidant un convoi exceptionnel le long d'un navire, port de Nantes Saint-Nazaire"
+    - titre: "Virage Group"
+      texte: "90 portraits de salariés et une photothèque, à Nantes."
+      url: /viragegroup
+      picture: viragegroup_34.jpg
+      alt: "Salariée de Virage Group à son ordinateur, devant un micro, Nantes"
+  liens:
+    - texte: "photographe agricole en Vendée"
+      url: /photographe-agriculture-vendee
+    - texte: "le portrait de Paul"
+      url: /portrait-paul-vendee
+    - texte: "le portrait de Rémi"
+      url: /portrait-remi-vendee
+contact:
+  titre: "Une ferme, un atelier à montrer ? Parlons-en."
+  texte: "Dites-moi quoi, où et pour quel usage. Je vous réponds avec un devis."
