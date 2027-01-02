@@ -25,6 +25,12 @@
 .home-presse-titres { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 22px 44px; max-width: 700px; margin: 20px auto; padding: 0; list-style: none; }
 .home-presse-titres img { display: block; opacity: .85; }
 
+@media (min-width: 1200px) {
+  .home-presse-titres { flex-wrap: nowrap; gap: 0 40px; max-width: none; }
+  .home-presse-titres li { flex: 0 1 auto; min-width: 0; }
+  .home-presse-titres img { max-width: 100%; height: auto; }
+}
+
 /* === Accueil : onglets === */
 /* carousel.css impose height: 100% à tout .active : on l'annule ici */
 .home-portfolio .active { height: auto; }
